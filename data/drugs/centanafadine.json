@@ -201,7 +201,7 @@
     "us": {
       "applicationNumber": "218145",
       "applicationType": "NDA",
-      "sponsor": "OTSUKA PHARMACEUTICAL CO LTD",
+      "sponsor": "OTSUKA",
       "originalApprovalDate": {
         "value": "2026-07-24",
         "precision": "day"
@@ -225,7 +225,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -2693,6 +2696,199 @@
       "changeLog": []
     },
     {
+      "id": "405-201-00150",
+      "nctId": "NCT07962201",
+      "protocolNumber": "405-201-00150",
+      "title": "A Phase 1, Open-label, Randomized Trial to Evaluate the Relative Bioavailability of Centanafadine QD XR Oral Capsules in Healthy Adults",
+      "briefTitle": "A Trial to Compare the Amount of Centanafadine That Enters the Bloodstream for Different Lots of Centanafadine QD XR",
+      "phase": "PHASE1",
+      "roles": [],
+      "status": "COMPLETED",
+      "sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "INTERVENTIONAL",
+      "conditions": [
+        "Attention Deficit Disorder With Hyperactivity"
+      ],
+      "conditionMesh": [
+        {
+          "id": "D001289",
+          "term": "Attention Deficit Disorder with Hyperactivity"
+        }
+      ],
+      "startDate": {
+        "value": "2024-01-09",
+        "precision": "day"
+      },
+      "primaryCompletionDate": {
+        "value": "2024-09-23",
+        "precision": "day"
+      },
+      "completionDate": {
+        "value": "2024-09-23",
+        "precision": "day"
+      },
+      "enrollment": {
+        "count": 96,
+        "type": "ACTUAL"
+      },
+      "design": {
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "model": "CROSSOVER",
+        "primaryPurpose": "TREATMENT"
+      },
+      "population": {
+        "minAge": "18 Years",
+        "maxAge": "55 Years",
+        "sex": "ALL",
+        "healthyVolunteers": true,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Arm 1 - Sequence 1: Treatment A+ Treatment B+ Treatment C+ Treatment D",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 164.4 milligrams (mg), containing Talc 1, orally, on Day 1 in Treatment A followed by centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 4 in Treatment B, then they received centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 7 in Treatment C, thereafter they received centanafadine QD XR 2 × 164.4 containing Talc 2, orally, on Day 10 in Treatment D."
+        },
+        {
+          "label": "Arm 1 - Sequence 2: Treatment C+ Treatment A+ Treatment D+ Treatment B",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 1 in Treatment C followed by centanafadine QD XR 164.4 mg containing Talc 1, orally, on Day 4 in Treatment A, then they received centanafadine QD XR 2 × 164.4 containing Talc 2, orally, on Day 7 in Treatment D, thereafter they received centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 10 in Treatment B."
+        },
+        {
+          "label": "Arm 1 - Sequence 3: Treatment B+ Treatment D + Treatment A + Treatment C",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 1 in Treatment B followed by centanafadine QD XR 2 × 164.4 mg containing Talc 2, orally, on Day 4 in Treatment D, then they received centanafadine QD XR 164.4 mg containing Talc 1, orally, on Day 7 in Treatment A, thereafter they received centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 10 in Treatment C."
+        },
+        {
+          "label": "Arm 1 - Sequence 4: Treatment D + Treatment C + Treatment B + Treatment A",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 2 × 164.4 mg containing Talc 2, orally, on Day 1 in Treatment D followed by centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 4 in Treatment C, then they received centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 7 in Treatment B, thereafter they received centanafadine QD XR 164.4 mg containing Talc 1 orally, on Day 10 in Treatment A."
+        },
+        {
+          "label": "Arm 2 -Sequence 1: Treatment A + Treatment B + Treatment C + Treatment D",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 164.4 mg containing Talc 1, orally, on Day 1 in Treatment A followed by centanafadine QD XR 164.4 mg containing Talc 3, orally, on Day 4 in Treatment B, then they received centanafadine QD XR 164.4 mg containing Talc 4, orally, on Day 7 in Treatment C, thereafter they received centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 10 in Treatment D."
+        },
+        {
+          "label": "Arm 2 - Sequence 2: Treatment C + Treatment A + Treatment D + Treatment B",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 164.4 mg containing Talc 4, orally, on Day 1 in Treatment C followed by centanafadine QD XR 164.4 mg containing Talc 1, orally, on Day 4 in Treatment A, then they received centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 7 in Treatment D, thereafter they received centanafadine QD XR 164.4 mg containing Talc 3, orally, on Day 10 in Treatment B."
+        },
+        {
+          "label": "Arm 2 - Sequence 3: Treatment B + Treatment D + Treatment A + Treatment C",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 164.4 mg containing Talc 3 orally, on Day 1 in Treatment B followed by centanafadine QD XR 164.4 mg containing Talc 2 orally, on Day 4 in Treatment D, then they received centanafadine QD XR 164.4 mg containing Talc 1, orally, on Day 7 in Treatment A, thereafter they received centanafadine QD XR 164.4 mg containing Talc 4, orally, on Day 10 in Treatment C."
+        },
+        {
+          "label": "Arm 2 - Sequence 4: Treatment D + Treatment C + Treatment B + Treatment A",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 164.4 mg containing Talc 2, orally, on Day 1 in Treatment D followed by centanafadine QD XR 164.4 mg containing Talc 4 orally, on Day 4 in Treatment C, then they received centanafadine QD XR 164.4 mg, containing Talc 3, orally, on Day 7 in Treatment B, thereafter they received centanafadine QD XR 164.4 mg containing Talc 1, orally, on Day 10 in Treatment A."
+        },
+        {
+          "label": "Arm 3 - Sequence 1: Treatment A + Treatment B + Treatment C + Treatment D",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 1 in Treatment A followed by centanafadine QD XR 328.8 mg containing Talc 3 orally, on Day 4 in Treatment B, then they received centanafadine QD XR 328.8 mg containing Talc 4 orally, on Day 7 in Treatment C, thereafter they received centanafadine QD XR 2 × 164.4 mg containing Talc 2 orally, on Day 10 in Treatment D."
+        },
+        {
+          "label": "Arm 3 - Sequence 2: Treatment C + Treatment A + Treatment D + Treatment B",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 4, orally, on Day 1 in Treatment C followed by centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 4 in Treatment A, then they received centanafadine QD XR 2 × 164.4 mg containing Talc 2, orally, on Day 7 in Treatment D, thereafter they received centanafadine QD XR 328.8 mg containing Talc 3, orally, on Day 10 in Treatment B."
+        },
+        {
+          "label": "Arm 3 - Sequence 3: Treatment B + Treatment D + Treatment A + Treatment C",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 3, orally, on Day 1 in Treatment B followed by centanafadine QD XR 2 × 164.4 mg containing Talc 2, orally, on Day 4 in Treatment D, then they received centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 7 in Treatment A, thereafter they received centanafadine QD XR 328.8 mg containing Talc 4, orally, on Day 10 in Treatment C."
+        },
+        {
+          "label": "Arm 3 - Sequence 4: Treatment D + Treatment C + Treatment B + Treatment A",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 2 × 164.4 mg containing Talc 2, orally, on Day 1 in Treatment D followed by centanafadine QD XR 328.8 mg containing Talc 4, orally, on Day 4 in Treatment C, then they received centanafadine QD XR 328.8 mg containing Talc 3, orally, on Day 7 in Treatment B, thereafter they received centanafadine QD XR 328.8 mg containing Talc 1, orally, on Day 10 in Treatment A."
+        },
+        {
+          "label": "Arm 4 - Sequence 1: Treatment A + Treatment B + Treatment C + Treatment D",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 3, administered orally as an intact capsule, on Day 1 in Treatment A followed by centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled on applesauce), orally, on Day 4 in Treatment B, then they received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled onto yogurt), orally, on Day 7 in Treatment C, thereafter they received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled in orange juice), orally, on Day 10 in Treatment D."
+        },
+        {
+          "label": "Arm 4 - Sequence 2: Treatment C + Treatment A + Treatment D + Treatment B",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled onto yogurt), orally, on Day 1 in Treatment C followed by centanafadine QD XR 328.8 mg containing Talc 3, administered orally as an intact capsule on Day 4 in Treatment A, then they received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled in orange juice), orally, on Day 7 in Treatment D, thereafter they received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled on applesauce), orally, on Day 10 in Treatment B."
+        },
+        {
+          "label": "Arm 4 - Sequence 3: Treatment B + Treatment D + Treatment A + Treatment C",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled on applesauce), orally, on Day 1 in Treatment B followed by centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled in orange juice), orally, on Day 4 in Treatment D, then they received centanafadine QD XR 328.8 mg containing Talc 3, administered orally as an intact capsule, on Day 7 in Treatment A , thereafter they received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled onto yogurt), orally, on Day 10 in Treatment C."
+        },
+        {
+          "label": "Arm 4 - Sequence 4: Treatment D + Treatment C + Treatment B + Treatment A",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled in orange juice), orally, on day 1 in Treatment D followed by centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled onto yogurt), orally, on day 4 in Treatment C, then they received centanafadine QD XR 328.8 mg containing Talc 3 (capsule contents sprinkled on applesauce), orally, on day 7 in Treatment B, thereafter they received centanafadine QD XR 328.8 mg containing Talc 3, administered orally as an intact capsule, on day 10 in Treatment A."
+        }
+      ],
+      "primaryEndpoints": [
+        "Maximum Plasma Concentration (Cmax) of Centanafadine",
+        "Area Under the Concentration-time Curve Calculated to the Last Observable Concentration at Time t (AUCt) of Centanafadine",
+        "Area Under the Concentration-time Curve From Time Zero to Infinity (AUCinfinity) of Centanafadine"
+      ],
+      "secondaryEndpoints": [
+        "Area Under the Concentration-time Curve From Time Zero to 24 hours (AUC0-24h) of Centanafadine",
+        "Time to Reach Maximum Observed Plasma Concentration (Tmax) of Centanafadine",
+        "Apparent Clearance (CL/F) of Centanafadine From Plasma After Extravascular Administration",
+        "Volume of Distribution (Vz/F) of Centanafadine After Extravascular Administration",
+        "Terminal Elimination Half-Life (t½,z) of Centanafadine",
+        "Cmax of EB-10601",
+        "AUCt of EB-10601",
+        "AUCinfinity of EB-10601",
+        "AUC0-24h of EB-10601",
+        "Tmax of EB-10601",
+        "t½,z of EB-10601",
+        "Number of Participants With Treatment-Emergent Adverse Events (TEAEs)",
+        "Number of Participants With Potentially Clinically Relevant Changes in Clinical Laboratory Test Parameters",
+        "Number of Participants With Potentially Clinically Relevant Changes in Vital Signs",
+        "Number of Participants With Changes in Columbia-Suicide Severity Rating Scale (C-SSRS)",
+        "Number of Participants With Potentially Clinically Relevant Changes in 12-lead Electrocardiogram (ECG) Parameters"
+      ],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962201",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962201",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962201",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962201",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962201",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
+    },
+    {
       "id": "405-201-00157",
       "nctId": "NCT07253441",
       "protocolNumber": "405-201-00157",
@@ -2869,6 +3065,117 @@
         },
         "design": {
           "sourceUrl": "https://clinicaltrials.gov/study/NCT07253441",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
+    },
+    {
+      "id": "405-201-00154",
+      "nctId": "NCT07962305",
+      "protocolNumber": "405-201-00154",
+      "title": "A Phase 1, Open-label Trial to Determine the Dose Proportionality and Multiple Dose Pharmacokinetics of Centanafadine Once Daily Extended-release Oral Capsules in Healthy Adults",
+      "briefTitle": "A Study to Test How Different Doses of Centanafadine Given for Multiple Days Are Taken up in the Body",
+      "phase": "PHASE1",
+      "roles": [],
+      "status": "COMPLETED",
+      "sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "INTERVENTIONAL",
+      "conditions": [
+        "Attention Deficit Disorder With Hyperactivity"
+      ],
+      "conditionMesh": [
+        {
+          "id": "D001289",
+          "term": "Attention Deficit Disorder with Hyperactivity"
+        }
+      ],
+      "startDate": {
+        "value": "2024-10-09",
+        "precision": "day"
+      },
+      "primaryCompletionDate": {
+        "value": "2024-11-14",
+        "precision": "day"
+      },
+      "completionDate": {
+        "value": "2024-11-14",
+        "precision": "day"
+      },
+      "enrollment": {
+        "count": 16,
+        "type": "ACTUAL"
+      },
+      "design": {
+        "allocation": "NA",
+        "masking": "NONE",
+        "model": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT"
+      },
+      "population": {
+        "minAge": "18 Years",
+        "maxAge": "55 Years",
+        "sex": "ALL",
+        "healthyVolunteers": true,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Centanafadine",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received centanafadine 164.4 milligrams (mg), once daily extended release (QD XR) capsules, orally, from Day 1 to Day 4, followed by centanafadine 246.6 mg, QD XR capsules, orally, from Day 6 to Day 9, and then centanafadine 328.8 mg, QD XR capsules, orally, from Day 11 to Day 14."
+        }
+      ],
+      "primaryEndpoints": [
+        "Maximum (or Peak) Serum Concentration at Steady State (Css,max) of Centanafadine and its Metabolites",
+        "Area Under the Plasma Concentration-Time Curve Over the Dosing Interval at Steady State (AUCτ) of Centanafadine and its Metabolites",
+        "Apparent Clearance at Steady State (CLss/F) of Centanafadine",
+        "Volume of Distribution at Steady State (Vzss/F) of Centanafadine"
+      ],
+      "secondaryEndpoints": [
+        "Time to Maximum (or peak) Serum Concentration (tmax) of Centanafadine and its Metabolites",
+        "Terminal-Phase Elimination Half-Life (t1/2,z) of Centanafadine and its Metabolites",
+        "Concentration of Drug in Plasma at 24 hours (C24h) of Centanafadine and its Metabolites",
+        "Number of Participants with Adverse Events (AEs)",
+        "Number of Participants With Potentially Clinically Relevant Laboratory Tests",
+        "Number of Participants With Potentially Clinically Relevant Vital Signs",
+        "Number of Participants With Potentially Clinically Relevant 12- lead Electrocardiogram (ECG) Test Results",
+        "Percentage of Participants With Suicidal Ideation or Suicidal Behavior Using the Columbia-Suicide Severity Rating Scale (C-SSRS)"
+      ],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962305",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962305",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962305",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962305",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07962305",
           "sourceLabel": "ClinicalTrials.gov",
           "extractedBy": "api",
           "verified": false
@@ -3702,5 +4009,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-09T20:07:26.064Z"
+  "lastIngestedAt": "2026-11-29T08:46:32.474Z"
 }
