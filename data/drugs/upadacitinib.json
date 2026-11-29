@@ -1014,8 +1014,8 @@
       "reviewOffice": {
         "name": "Office of Immunology and Inflammation",
         "provenance": {
-          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s034,218347Orig1s008ltr.pdf",
-          "sourceLabel": "Approval letter (SUPPL-34), signature",
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+          "sourceLabel": "Approval letter (SUPPL-37), signature",
           "quote": "Division of Rheumatology and Transplant Medicine Office of Immunology and Inflammation Office of New Drugs Center for Drug Evaluation and Research",
           "extractedBy": "regex",
           "verified": false
@@ -20082,6 +20082,44 @@
         "extractedBy": "api",
         "verified": false
       }
+    },
+    {
+      "id": "fda-suppl-37",
+      "type": "FDA_SUPPLEMENT",
+      "region": "US",
+      "date": {
+        "value": "2026-11-23",
+        "precision": "day"
+      },
+      "label": "Supplement approved — labeling",
+      "shortLabel": "+Labeling",
+      "description": "Labeling",
+      "submissionNumber": "SUPPL-37",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22NDA211675%22&limit=1",
+        "sourceLabel": "openFDA Drugs@FDA",
+        "extractedBy": "api",
+        "verified": false
+      }
+    },
+    {
+      "id": "fda-suppl-32",
+      "type": "FDA_SUPPLEMENT",
+      "region": "US",
+      "date": {
+        "value": "2026-11-23",
+        "precision": "day"
+      },
+      "label": "Supplement approved — efficacy",
+      "shortLabel": "+Efficacy",
+      "description": "Efficacy",
+      "submissionNumber": "SUPPL-32",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22NDA211675%22&limit=1",
+        "sourceLabel": "openFDA Drugs@FDA",
+        "extractedBy": "api",
+        "verified": false
+      }
     }
   ],
   "sources": [
@@ -20153,190 +20191,202 @@
     },
     {
       "id": "doc-10",
+      "label": "Letter (SUPPL-37)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+      "type": "fda_review"
+    },
+    {
+      "id": "doc-11",
       "label": "Label (SUPPL-29)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675Orig1s029lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-11",
+      "id": "doc-12",
       "label": "Letter (SUPPL-29)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s029ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-12",
+      "id": "doc-13",
       "label": "Letter (SUPPL-4)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/211675Orig1s004ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-13",
+      "id": "doc-14",
       "label": "Label (SUPPL-4)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211675s004lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-14",
+      "id": "doc-15",
       "label": "Review (SUPPL-4)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/211675Orig1s004.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-15",
+      "id": "doc-16",
       "label": "Label (SUPPL-27)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675s027,218347s002lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-16",
+      "id": "doc-17",
       "label": "Letter (SUPPL-27)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s027; 218347Orig1s002ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-17",
+      "id": "doc-18",
       "label": "Letter (SUPPL-19)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/211675Orig1s019ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-18",
+      "id": "doc-19",
       "label": "Label (SUPPL-19)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211675s019lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-19",
+      "id": "doc-20",
       "label": "Label (SUPPL-2)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/211675s002s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-20",
+      "id": "doc-21",
       "label": "Letter (SUPPL-2)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/211675Orig1s002,s005ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-21",
+      "id": "doc-22",
       "label": "Label (SUPPL-25)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675s025lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-22",
+      "id": "doc-23",
       "label": "Letter (SUPPL-25)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s025ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-23",
+      "id": "doc-24",
       "label": "Letter (SUPPL-17)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/211675Orig1s017ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-24",
+      "id": "doc-25",
       "label": "Label (SUPPL-17)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211675s017lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-25",
+      "id": "doc-26",
       "label": "Label (SUPPL-15)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211675s015lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-26",
+      "id": "doc-27",
       "label": "Letter (SUPPL-15)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/211675Orig1s015ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-27",
+      "id": "doc-28",
       "label": "Label (SUPPL-21)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211675s021s022lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-28",
+      "id": "doc-29",
       "label": "Letter (SUPPL-21)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/211675Orig1s021, s022ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-29",
+      "id": "doc-30",
       "label": "Letter (SUPPL-7)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/211675Orig1s007ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-30",
+      "id": "doc-31",
       "label": "Label (SUPPL-7)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211675s007lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-31",
+      "id": "doc-32",
       "label": "Label (SUPPL-5)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/211675s002s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-32",
+      "id": "doc-33",
       "label": "Letter (SUPPL-5)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/211675Orig1s002,s005ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-33",
+      "id": "doc-34",
       "label": "Label (SUPPL-28)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675Orig1s028,218347Orig1s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-34",
+      "id": "doc-35",
       "label": "Letter (SUPPL-28)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s028,218347Orig1s005Correctedltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-35",
+      "id": "doc-36",
       "label": "Label (SUPPL-3)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211675s003lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-36",
+      "id": "doc-37",
       "label": "Letter (SUPPL-3)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/211675Orig1s003ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-37",
+      "id": "doc-38",
       "label": "Letter (SUPPL-34)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s034,218347Orig1s008ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-38",
+      "id": "doc-39",
       "label": "Label (SUPPL-34)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347Orig1s008,211675Orig1s034lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-39",
+      "id": "doc-40",
       "label": "Label (SUPPL-1)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/211675s001lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-40",
+      "id": "doc-41",
       "label": "Letter (SUPPL-1)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/211675Orig1s001ltr.pdf",
       "type": "fda_review"
+    },
+    {
+      "id": "doc-42",
+      "label": "Letter (SUPPL-32)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+      "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:15:28.077Z"
+  "lastIngestedAt": "2026-11-29T08:51:22.564Z"
 }
