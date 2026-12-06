@@ -240,7 +240,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -2831,6 +2834,109 @@
         }
       },
       "changeLog": []
+    },
+    {
+      "id": "serena-1a",
+      "nctId": "NCT07960589",
+      "protocolNumber": "D853BC00001",
+      "acronym": "SERENA-1a",
+      "title": "SERENA-1a: A Phase Ib, Open-label Study to Evaluate the Safety and Tolerability of Camizestrant in Combination With Dalpiciclib in Participants With ER-Positive, HER2-Negative Advanced Breast Cancer Who Have Not Received Any Systemic Treatment for Advanced Disease",
+      "briefTitle": "A Study to Investigate the Safety and Tolerability of Camizestrant in Combination With Dalpiciclib in Participants With ER+/HER2- Advanced Breast Cancer.",
+      "phase": "PHASE1",
+      "roles": [],
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "AstraZeneca",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "INTERVENTIONAL",
+      "conditions": [
+        "ER-Positive, HER2-Negative Advanced Breast Cancer"
+      ],
+      "startDate": {
+        "value": "2026-12-30",
+        "precision": "day"
+      },
+      "primaryCompletionDate": {
+        "value": "2028-08-29",
+        "precision": "day"
+      },
+      "completionDate": {
+        "value": "2028-08-29",
+        "precision": "day"
+      },
+      "enrollment": {
+        "count": 24,
+        "type": "ESTIMATED"
+      },
+      "design": {
+        "allocation": "NON_RANDOMIZED",
+        "masking": "NONE",
+        "model": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT"
+      },
+      "population": {
+        "minAge": "18 Years",
+        "maxAge": "130 Years",
+        "sex": "FEMALE",
+        "healthyVolunteers": false,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Camizestrant + Dalpiciclib",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive doublet treatment of camizestrant and dalpiciclib. Camizestrant at 75 mg QD. Dalpiciclib starting at dose level 1 QD with a potential de-escalation to dose level 2 QD. Treatment will continue in 4-week cycles until disease progression or unacceptable toxicity."
+        }
+      ],
+      "primaryEndpoints": [
+        "Number of participants with adverse events(AEs) and serious adverse events(SAEs)"
+      ],
+      "secondaryEndpoints": [
+        "Maximum Observed Plasma Concentration of Camizestrant",
+        "Area Under the Plasma Concentration-Time Curve of Camizestrant",
+        "Maximum Observed Plasma Concentration of Dalpiciclib",
+        "Area Under the Plasma Concentration-Time Curve of Dalpiciclib",
+        "Objective Response Rate (ORR)",
+        "Duration of Response (DoR)",
+        "Clinical Benefit Rate at 24 weeks (CBR24)",
+        "Progression-Free Survival (PFS)"
+      ],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960589",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960589",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960589",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960589",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960589",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
     }
   ],
   "milestones": [
@@ -2874,5 +2980,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-15T07:51:49.336Z"
+  "lastIngestedAt": "2026-12-06T08:52:03.822Z"
 }
