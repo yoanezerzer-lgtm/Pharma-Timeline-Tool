@@ -4,7 +4,17 @@
   "inn": "lebrikizumab",
   "modality": "Biologic (BLA)",
   "sponsor": "ELI LILLY AND CO",
+  "mechanism": "Interleukin-13 Antagonist",
   "pharmacology": {
+    "drugClass": {
+      "name": "Interleukin-13 Antagonist",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22BLA761306%22&limit=1",
+        "sourceLabel": "openFDA: Established Pharmacologic Class",
+        "extractedBy": "api",
+        "verified": false
+      }
+    },
     "sections": [
       {
         "number": "12.1",
@@ -142,7 +152,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "INJECTION"
+      ]
     }
   },
   "trials": [
@@ -2200,7 +2213,7 @@
       "briefTitle": "A Study to Assess the Long-Term Safety and Efficacy of Lebrikizumab (LY3650150) in Participants 6 Months to <18 Years of Age With Moderate-to-Severe Atopic Dermatitis",
       "phase": "PHASE3",
       "roles": [],
-      "status": "ENROLLING_BY_INVITATION",
+      "status": "ACTIVE_NOT_RECRUITING",
       "sponsor": "Eli Lilly and Company",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -2309,7 +2322,14 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "ENROLLING_BY_INVITATION",
+          "newValue": "ACTIVE_NOT_RECRUITING",
+          "detectedAt": "2026-12-06T08:54:25.654Z"
+        }
+      ]
     },
     {
       "id": "18791",
@@ -3226,5 +3246,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-09T20:44:52.177Z"
+  "lastIngestedAt": "2026-12-06T08:54:25.654Z"
 }
