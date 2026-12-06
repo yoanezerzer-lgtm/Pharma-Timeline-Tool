@@ -720,7 +720,7 @@
               "Who is more likely to develop COPD?",
               "Certain factors make you more likely to develop COPD. These include:",
               "• Smoking. This is the main risk factor. Up to 75% of people who have COPD smoke or used to smoke.",
-              "• Long-term exposure to other lung irritants, such as secondhand smoke, air pollution, and chemical fumes and dusts from the environment or workplace",
+              "• Long-term exposure to other lung irritants, such as secondhand smoke, air pollution, and chemical fumes and dusts from the environment or workplace.",
               "• Age. Most people who have COPD are at least 40 years old when their symptoms begin.",
               "• Genetics. This includes alpha-1 antitrypsin deficiency, which is a genetic condition. Also, smokers who get COPD are more likely to get it if they have a family history of COPD.",
               "• Asthma. People who have asthma have more risk of developing COPD than people who don't have asthma. But most people with asthma will not get COPD.",
@@ -737,7 +737,7 @@
               "• Ask about your medical history, which includes asking about your symptoms",
               "• Ask about your family history",
               "• Ask if you have ever smoked or been exposed to secondhand smoke and other lung irritants",
-              "• Order various tests, such as lung function tests, a chest x-ray or CT scan",
+              "• Order various tests, such as lung function tests, a chest x-ray, or a CT scan",
               "• Order blood tests, which may include an arterial blood gas test or an alpha-1 antitrypsin test",
               "What are the treatments for COPD?",
               "There is no cure for COPD. However, treatments can help with symptoms, slow the progress of the disease, and improve your ability to stay active. There are also treatments to prevent or treat complications of the disease. Treatments include:",
@@ -748,9 +748,9 @@
               "• Increasing your physical activity as your condition allows. Ask your provider about how much physical activity you can do. Physical activity can strengthen the muscles that help you breathe and improve your overall wellness.",
               "• Medicines, such as:",
               "• Bronchodilators, which relax the muscles around your airways. This helps open your airways and makes breathing easier. Most bronchodilators are taken through an inhaler. In more severe cases, the inhaler may also contain steroids to reduce inflammation.",
-              "• Vaccines for the flu and pneumococcal pneumonia, since people with COPD are at higher risk for serious problems from these diseases",
-              "• Antibiotics if you get a bacterial lung infection",
-              "• Biologics, which are a type of medicine made from living sources, such as cells, tissues, and proteins. A biologic medicine may reduce inflammation in certain types of COPD",
+              "• Vaccines for the flu and pneumococcal pneumonia, since people with COPD are at higher risk for serious problems from these diseases.",
+              "• Antibiotics if you get a bacterial lung infection.",
+              "• Biologics, which are a type of medicine made from living sources, such as cells, tissues, and proteins. A biologic medicine may reduce inflammation in certain types of COPD.",
               "• Oxygen therapy, if you have severe COPD and low levels of oxygen in your blood. Oxygen therapy can help you breathe better. You may need extra oxygen all the time or only at certain times.",
               "• Pulmonary rehabilitation, which is a program that helps improve the well-being of people who have chronic breathing problems. It may include:",
               "• An exercise program",
@@ -5959,8 +5959,8 @@
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s017.pdf",
           "sourceLabel": "FDA approval package",
-          "page": 40,
-          "quote": "..........................................................................31 7.5.2. Study EFC13579 ............................................................................48 7.5.3. Stu",
+          "page": 154,
+          "quote": "characterized by an eosinophilic phenotype or with oral corticosteroid dependent asthma. EFC13579 (QUEST) was the pivotal, randomized, double-blind, placebo controlled of dupilumab used t",
           "extractedBy": "regex",
           "verified": false
         },
@@ -6522,8 +6522,8 @@
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s017.pdf",
           "sourceLabel": "FDA approval package",
-          "page": 40,
-          "quote": "..........................................................................48 7.5.3. Study EFC13691 ............................................................................68 7.6. Integ",
+          "page": 157,
+          "quote": "16.2.5 (16.2.5.4.1.1). - Prior marketing application for asthma for Studies EFC13579 and EFC13691 (with a loading dose of 600 mg), PK appendices: Section 5.3.5.1 Studies EFC13579 and EFC1",
           "extractedBy": "regex",
           "verified": false
         }
@@ -10665,9 +10665,9 @@
           "approval": {
             "submission": "SUPPL-64",
             "provenance": {
-              "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s064ltr.pdf",
-              "sourceLabel": "Approval letter (SUPPL-64): the only approval of this indication",
-              "quote": "This Prior Approval supplemental biologics license application provides for the use of Dupixent as an add-on maintenance treatment in adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype.",
+              "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s064.pdf",
+              "sourceLabel": "FDA review (SUPPL-64): names the trial 131 times, 4× as often as any other trial",
+              "quote": "The safety review comprises the individual pivotal trial safety results and pooled safety results from EFC15804 and EFC15805, in the context of the established safety profile of dupilumab for other indications.",
               "extractedBy": "rule",
               "verified": false
             }
@@ -10840,13 +10840,64 @@
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s017.pdf",
           "sourceLabel": "FDA approval package",
-          "page": 60,
-          "quote": "randomized, double-blind, multicenter, parallel-group, placebo-controlled trials (BOREAS [NCT03930732] and NOTUS [NCT04456673]) of 52 weeks duration. The two trials enrolled a total of 1874 a",
+          "page": 113,
+          "quote": "nt Individual Trials Used To Support Efficacy......................................... 61 EFC15804 (BOREAS) Design .........................................................................",
           "extractedBy": "regex",
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "roles",
+          "previousValue": [
+            {
+              "indication": "Chronic Obstructive Pulmonary Disease",
+              "role": "PIVOTAL",
+              "provenance": {
+                "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s074lbl.pdf",
+                "sourceLabel": "Approved label, section 14 (Clinical Studies — Chronic Obstructive Pulmonary Disease)",
+                "quote": "Trial identifier appears within the Chronic Obstructive Pulmonary Disease section 14 span, and the trial is sponsor-run and interventional.",
+                "extractedBy": "rule",
+                "verified": false
+              },
+              "approval": {
+                "submission": "SUPPL-64",
+                "provenance": {
+                  "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s064ltr.pdf",
+                  "sourceLabel": "Approval letter (SUPPL-64): the only approval of this indication",
+                  "quote": "This Prior Approval supplemental biologics license application provides for the use of Dupixent as an add-on maintenance treatment in adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype.",
+                  "extractedBy": "rule",
+                  "verified": false
+                }
+              }
+            }
+          ],
+          "newValue": [
+            {
+              "indication": "Chronic Obstructive Pulmonary Disease",
+              "role": "PIVOTAL",
+              "provenance": {
+                "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s074lbl.pdf",
+                "sourceLabel": "Approved label, section 14 (Clinical Studies — Chronic Obstructive Pulmonary Disease)",
+                "extractedBy": "rule",
+                "verified": false,
+                "quote": "Trial identifier appears within the Chronic Obstructive Pulmonary Disease section 14 span, and the trial is sponsor-run and interventional."
+              },
+              "approval": {
+                "submission": "SUPPL-64",
+                "provenance": {
+                  "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s064.pdf",
+                  "sourceLabel": "FDA review (SUPPL-64): names the trial 131 times, 4× as often as any other trial",
+                  "quote": "The safety review comprises the individual pivotal trial safety results and pooled safety results from EFC15804 and EFC15805, in the context of the established safety profile of dupilumab for other indications.",
+                  "extractedBy": "rule",
+                  "verified": false
+                }
+              }
+            }
+          ],
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        }
+      ]
     },
     {
       "id": "r668-ad-1760",
@@ -11805,9 +11856,9 @@
           "approval": {
             "submission": "SUPPL-64",
             "provenance": {
-              "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s064ltr.pdf",
-              "sourceLabel": "Approval letter (SUPPL-64): the only approval of this indication",
-              "quote": "This Prior Approval supplemental biologics license application provides for the use of Dupixent as an add-on maintenance treatment in adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype.",
+              "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s064.pdf",
+              "sourceLabel": "FDA review (SUPPL-64): names the trial 131 times, 4× as often as any other trial",
+              "quote": "The safety review comprises the individual pivotal trial safety results and pooled safety results from EFC15804 and EFC15805, in the context of the established safety profile of dupilumab for other indications.",
               "extractedBy": "rule",
               "verified": false
             }
@@ -11978,13 +12029,64 @@
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s017.pdf",
           "sourceLabel": "FDA approval package",
-          "page": 60,
-          "quote": ", multicenter, parallel-group, placebo-controlled trials (BOREAS [NCT03930732] and NOTUS [NCT04456673]) of 52 weeks duration. The two trials enrolled a total of 1874 adult subjects with COPD.",
+          "page": 114,
+          "quote": "..................................................................................... 102 EFC15805 (NOTUS) Design...........................................................................",
           "extractedBy": "regex",
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "roles",
+          "previousValue": [
+            {
+              "indication": "Chronic Obstructive Pulmonary Disease",
+              "role": "PIVOTAL",
+              "provenance": {
+                "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s074lbl.pdf",
+                "sourceLabel": "Approved label, section 14 (Clinical Studies — Chronic Obstructive Pulmonary Disease)",
+                "quote": "Trial identifier appears within the Chronic Obstructive Pulmonary Disease section 14 span, and the trial is sponsor-run and interventional.",
+                "extractedBy": "rule",
+                "verified": false
+              },
+              "approval": {
+                "submission": "SUPPL-64",
+                "provenance": {
+                  "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s064ltr.pdf",
+                  "sourceLabel": "Approval letter (SUPPL-64): the only approval of this indication",
+                  "quote": "This Prior Approval supplemental biologics license application provides for the use of Dupixent as an add-on maintenance treatment in adult patients with inadequately controlled chronic obstructive pulmonary disease (COPD) and an eosinophilic phenotype.",
+                  "extractedBy": "rule",
+                  "verified": false
+                }
+              }
+            }
+          ],
+          "newValue": [
+            {
+              "indication": "Chronic Obstructive Pulmonary Disease",
+              "role": "PIVOTAL",
+              "provenance": {
+                "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s074lbl.pdf",
+                "sourceLabel": "Approved label, section 14 (Clinical Studies — Chronic Obstructive Pulmonary Disease)",
+                "extractedBy": "rule",
+                "verified": false,
+                "quote": "Trial identifier appears within the Chronic Obstructive Pulmonary Disease section 14 span, and the trial is sponsor-run and interventional."
+              },
+              "approval": {
+                "submission": "SUPPL-64",
+                "provenance": {
+                  "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s064.pdf",
+                  "sourceLabel": "FDA review (SUPPL-64): names the trial 131 times, 4× as often as any other trial",
+                  "quote": "The safety review comprises the individual pivotal trial safety results and pooled safety results from EFC15804 and EFC15805, in the context of the established safety profile of dupilumab for other indications.",
+                  "extractedBy": "rule",
+                  "verified": false
+                }
+              }
+            }
+          ],
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        }
+      ]
     },
     {
       "id": "r668-as-1903",
@@ -14085,11 +14187,11 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2027-04-24",
+        "value": "2027-04-26",
         "precision": "day"
       },
       "completionDate": {
-        "value": "2027-04-24",
+        "value": "2027-04-26",
         "precision": "day"
       },
       "enrollment": {
@@ -14111,34 +14213,24 @@
       },
       "arms": [
         {
-          "label": "Dupilumab + ICS/LABA",
+          "label": "Dupilumab + medium dose ICS/LABA",
           "type": "EXPERIMENTAL",
           "description": "Randomized 1:1"
         },
         {
-          "label": "Placebo + ICS/LABA",
+          "label": "Placebo + high dose ICS/LABA",
           "type": "PLACEBO_COMPARATOR",
           "description": "Randomized 1:1"
         }
       ],
       "primaryEndpoints": [
-        "Annualized severe asthma exacerbation rate"
+        "Hierarchical Composite Endpoint Consisting of Multiple Asthma Disease Centric Components Between Dupilumab vs. High Dose ICS Escalation Utilizing a Win Ratio Approach"
       ],
       "secondaryEndpoints": [
-        "Change in pre-bronchodilator Forced expiratory volume in the first second (FEV1)",
-        "Annualized cumulative dose of systemic corticosteroid exposure to treat severe asthma exacerbations",
-        "Change in Asthma Control Questionnaire (ACQ-5)",
-        "Proportion of participants achieving ACQ-5 <1.5",
-        "Change in pre-bronchodilator FEV1",
-        "Change in percent predicted FEV1",
-        "Change in peak expiratory flow (PEF)",
-        "Change in forced vital capacity (FVC)",
-        "Change in forced expiratory flow (FEF) 25-75%",
-        "Change in FEV1: FVC ratio",
-        "Change in post-bronchodilator FEV1",
-        "Time to first severe exacerbation event",
-        "Proportion of participants achieving a 0.5-point improvement minimal clinically important difference (MCID) in ACQ-5",
-        "Incidence of Treatment-emergent adverse event (TEAEs)"
+        "Change from Baseline in pre-BD FEV1",
+        "Proportion of Participants Who Achieve FeNO <25 Parts per Billion (ppb)",
+        "Change from Baseline in Asthma Control Questionnaire (ACQ-5)",
+        "Occurrence of Treatment-Emergent Adverse Events (TEAEs)"
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -14176,7 +14268,96 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2027-04-24",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2027-04-26",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2027-04-24",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2027-04-26",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Dupilumab + ICS/LABA",
+              "type": "EXPERIMENTAL",
+              "description": "Randomized 1:1"
+            },
+            {
+              "label": "Placebo + ICS/LABA",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Randomized 1:1"
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Dupilumab + medium dose ICS/LABA",
+              "type": "EXPERIMENTAL",
+              "description": "Randomized 1:1"
+            },
+            {
+              "label": "Placebo + high dose ICS/LABA",
+              "type": "PLACEBO_COMPARATOR",
+              "description": "Randomized 1:1"
+            }
+          ],
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Annualized severe asthma exacerbation rate"
+          ],
+          "newValue": [
+            "Hierarchical Composite Endpoint Consisting of Multiple Asthma Disease Centric Components Between Dupilumab vs. High Dose ICS Escalation Utilizing a Win Ratio Approach"
+          ],
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Change in pre-bronchodilator Forced expiratory volume in the first second (FEV1)",
+            "Annualized cumulative dose of systemic corticosteroid exposure to treat severe asthma exacerbations",
+            "Change in Asthma Control Questionnaire (ACQ-5)",
+            "Proportion of participants achieving ACQ-5 <1.5",
+            "Change in pre-bronchodilator FEV1",
+            "Change in percent predicted FEV1",
+            "Change in peak expiratory flow (PEF)",
+            "Change in forced vital capacity (FVC)",
+            "Change in forced expiratory flow (FEF) 25-75%",
+            "Change in FEV1: FVC ratio",
+            "Change in post-bronchodilator FEV1",
+            "Time to first severe exacerbation event",
+            "Proportion of participants achieving a 0.5-point improvement minimal clinically important difference (MCID) in ACQ-5",
+            "Incidence of Treatment-emergent adverse event (TEAEs)"
+          ],
+          "newValue": [
+            "Change from Baseline in pre-BD FEV1",
+            "Proportion of Participants Who Achieve FeNO <25 Parts per Billion (ppb)",
+            "Change from Baseline in Asthma Control Questionnaire (ACQ-5)",
+            "Occurrence of Treatment-Emergent Adverse Events (TEAEs)"
+          ],
+          "detectedAt": "2026-12-06T08:52:55.413Z"
+        }
+      ]
     },
     {
       "id": "edesia",
@@ -15693,250 +15874,256 @@
     },
     {
       "id": "doc-31",
+      "label": "Review (SUPPL-64)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761055Orig1s064.pdf",
+      "type": "fda_review"
+    },
+    {
+      "id": "doc-32",
       "label": "Label (SUPPL-70)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761055s070lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-32",
+      "id": "doc-33",
       "label": "Letter (SUPPL-70)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761055Orig1s070ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-33",
+      "id": "doc-34",
       "label": "Letter (SUPPL-54)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761055Orig1s054ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-34",
+      "id": "doc-35",
       "label": "Label (SUPPL-54)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761055s054lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-35",
+      "id": "doc-36",
       "label": "Label (SUPPL-46)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761055s046lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-36",
+      "id": "doc-37",
       "label": "Label (SUPPL-44)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761055s044lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-37",
+      "id": "doc-38",
       "label": "Letter (SUPPL-44)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/761055Orig1s044ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-38",
+      "id": "doc-39",
       "label": "Letter (SUPPL-50)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/761055Orig1s050ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-39",
+      "id": "doc-40",
       "label": "Label (SUPPL-50)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/761055s050lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-40",
+      "id": "doc-41",
       "label": "Letter (SUPPL-42)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/761055Orig1s042ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-41",
+      "id": "doc-42",
       "label": "Label (SUPPL-42)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761055s042lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-42",
+      "id": "doc-43",
       "label": "Label (SUPPL-7)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761055s007lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-43",
+      "id": "doc-44",
       "label": "Letter (SUPPL-7)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2018/761055Orig1s007ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-44",
+      "id": "doc-45",
       "label": "Review (SUPPL-7)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761055Orig1s007.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-45",
+      "id": "doc-46",
       "label": "Label (SUPPL-40)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/761055s040lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-46",
+      "id": "doc-47",
       "label": "Letter (SUPPL-40)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/761055Orig1s040ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-47",
+      "id": "doc-48",
       "label": "Review (SUPPL-40)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761055Orig1s040.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-48",
+      "id": "doc-49",
       "label": "Label (SUPPL-5)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761055s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-49",
+      "id": "doc-50",
       "label": "Letter (SUPPL-5)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2018/761055Orig1s005ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-50",
+      "id": "doc-51",
       "label": "Letter (SUPPL-16)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/761055Orig1s016ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-51",
+      "id": "doc-52",
       "label": "Label (SUPPL-16)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/761055s016lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-52",
+      "id": "doc-53",
       "label": "Label (SUPPL-3)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2018/761055s003lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-53",
+      "id": "doc-54",
       "label": "Letter (SUPPL-3)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2018/761055Orig1s003ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-54",
+      "id": "doc-55",
       "label": "Label (SUPPL-75)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761055s075lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-55",
+      "id": "doc-56",
       "label": "Letter (SUPPL-75)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761055Orig1s075ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-56",
+      "id": "doc-57",
       "label": "Letter (SUPPL-14)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/761055Orig1s014ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-57",
+      "id": "doc-58",
       "label": "Label (SUPPL-14)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2019/761055s014lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-58",
+      "id": "doc-59",
       "label": "Review (SUPPL-14)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761055Orig1s014rev.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-59",
+      "id": "doc-60",
       "label": "Label (SUPPL-20)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/761055s020lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-60",
+      "id": "doc-61",
       "label": "Letter (SUPPL-20)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/761055Orig1s020ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-61",
+      "id": "doc-62",
       "label": "Label (SUPPL-59)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761055s059lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-62",
+      "id": "doc-63",
       "label": "Letter (SUPPL-59)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s059ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-63",
+      "id": "doc-64",
       "label": "Label (SUPPL-12)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2019/761055s012lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-64",
+      "id": "doc-65",
       "label": "Letter (SUPPL-12)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2019/761055Orig1s012ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-65",
+      "id": "doc-66",
       "label": "Review (SUPPL-12)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761055Orig1s012.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-66",
+      "id": "doc-67",
       "label": "Label (SUPPL-57)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761055s057lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-67",
+      "id": "doc-68",
       "label": "Letter (SUPPL-57)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s057ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-68",
+      "id": "doc-69",
       "label": "Label (SUPPL-55)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761055s055lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-69",
+      "id": "doc-70",
       "label": "Letter (SUPPL-55)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/761055Orig1s055ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-70",
+      "id": "doc-71",
       "label": "Review (SUPPL-14)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/761055Orig1s014rev.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-71",
+      "id": "doc-72",
       "label": "Review (SUPPL-7)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/761055Orig1s007.pdf",
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:13:11.866Z"
+  "lastIngestedAt": "2026-12-06T08:52:55.413Z"
 }

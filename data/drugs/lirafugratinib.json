@@ -172,7 +172,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -277,34 +280,325 @@
         }
       ],
       "primaryEndpoints": [
-        "Part 1 and Part 4: Number of patients with adverse events and serious adverse events",
-        "Part 1: Determination of maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D) of RLY-4008",
-        "Part 2 and Part 3: Objective Response Rate (ORR) assessed by Independent Review Committee per RECIST v1.1",
-        "Part 4: Number of patients with dose interruptions",
-        "Part 4: Number of patients with dose reductions",
-        "Part 4: Number of patients with dose discontinuations"
+        "Parts 1, 2, 3, 4: Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+        "Parts 1, 2, 3: Objective Response Rate (ORR) Assessed by Independent Review Committee (IRC) Per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1",
+        "Part 4: Number of Participants With Dose Modifications"
       ],
       "secondaryEndpoints": [
-        "Part 1: FGFR2 gene status in plasma circulating tumor deoxyribonucleic acid (ctDNA) and tumor tissue",
-        "Part 1: Duration of Response (DOR) assessed by Investigator per RECIST v1.1",
-        "Part 1: Disease Control Rate (DCR) as assessed by Investigator per RECIST v1.1",
-        "Part 1, Part 2, and Part 3: Objective Response Rate (ORR) as assessed by Investigator per RECIST v1.1",
-        "Pharmacokinetic parameters including maximum plasma drug concentration (Cmax)",
-        "Pharmacokinetic parameters including area under the plasma concentration versus time curve (AUC)",
-        "Pharmacokinetic parameters including half-life (t1/2)",
-        "Part 1: Pharmacodynamic parameters including changes in fibroblast growth factor 23 (FGF-23)",
-        "Part 1: Pharmacodynamic parameters including changes in carcinoembryonic antigen (CEA)",
-        "Part 1: Pharmacodynamic parameters including changes in cancer antigen 19-9 (CA 19-9)",
-        "Part 2 and Part 3: Duration of response (DOR) assessed by Investigator and Independent Review Committee per RECIST v1.1",
-        "Part 2 and Part 3: Progression-free survival (PFS) assessed by Investigator and Independent Review Committee per RECIST v1.1",
-        "Part 2 and Part 3: Disease control rate (DCR) assessed by Investigator and Independent Review Committee per RECIST v1.1",
-        "Part 2 and Part 3:Overall survival (OS)",
-        "Part 2 and Part 3:Change from baseline in quality of life as assessed by EORTC QLQ-C30",
-        "Part 2 and Part 3:Dose intensity",
-        "Part 2 and Part 3: Number of patients with dose interruptions",
-        "Part 2 and Part 3: Number of patients with dose reductions",
-        "Part 2 and Part 3: Number of patients with dose discontinuations",
-        "Part 2 and Part 3: Correlation between FGFR2 genotype by central tissue assessment and antitumor response, as measured by ORR"
+        "Parts 1, 2, 3: Duration of Response (DOR) Assessed by IRC Per RECIST v1.1",
+        "Parts 1, 2, 3: Progression-free Survival (PFS) Assessed by IRC",
+        "Parts 1, 2, 3: Disease Control Rate (DCR) Assessed by IRC Per RECIST v1.1",
+        "Parts 1, 2, 3: Overall Survival (OS)",
+        "Part 1: Number of Participants With FGFR2 Gene Alterations in Plasma Circulating Tumor Deoxyribonucleic Acid (ctDNA)",
+        "Part 1: Duration of Response (DOR) Assessed by Investigator Per RECIST v1.1",
+        "Part 1: DCR as Assessed by Investigator Per RECIST v1.1",
+        "Parts 1, 2, 3: ORR as Assessed by Investigator Per RECIST v1.1",
+        "Parts 1, 2, 3: DCR as Assessed by Investigator Per RECIST v1.1",
+        "Parts 1, 2, 3: DOR as Assessed by Investigator Per RECIST v1.1",
+        "Parts 1, 2, 3: PFS as Assessed by Investigator Per RECIST v1.1",
+        "Parts 1, 2: Maximum Plasma Drug Concentration (Cmax) of Lirafugratinib",
+        "Parts 1, 2: Area Under the Concentration-time Curve During a Dosing Interval (AUC0-T) of Lirafugratinib",
+        "Parts 1, 2: Effective Half-life (Tehf) of Lirafugratinib",
+        "Parts 1, 2, 3, 4: Change From Baseline in Fibroblast Growth Factor 23 (FGF-23)",
+        "Parts 1, 2, 3, 4: Change From Baseline in Carcinoembryonic Antigen (CEA)",
+        "Parts 1, 2, 3, 4: Change From Baseline in Cancer Antigen 19-9 (CA 19-9)",
+        "Parts 2, 3: Change From Baseline in Quality of Life as Assessed by European Organization for Research and Treatment of Cancer Core Quality of Life Questionnaire (EORTC QLQ-C30) Global Health Status Score",
+        "Parts 1, 2, 3: Actual Dose Intensity",
+        "Parts 1, 2, 3: ORR by FGFR2 Genotype",
+        "Parts 1, 2, 3, 4: Number of Participants With Dose Modifications"
+      ],
+      "postedResults": [
+        {
+          "title": "Parts 1, 2, 3, 4: Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From date of first dose to 30 days after date of last dose (Up to approximately 45 months)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part 1: Lirafugratinib 20 mg BID"
+            },
+            {
+              "id": "OG001",
+              "title": "Part 1: Lirafugratinib 30 mg BID"
+            },
+            {
+              "id": "OG002",
+              "title": "Part 1: Lirafugratinib 50 mg BID"
+            },
+            {
+              "id": "OG003",
+              "title": "Part 1: Lirafugratinib 100 mg BID"
+            },
+            {
+              "id": "OG004",
+              "title": "Part 1: Lirafugratinib 20 mg QD"
+            },
+            {
+              "id": "OG005",
+              "title": "Part 1: Lirafugratinib 30 mg QD"
+            },
+            {
+              "id": "OG006",
+              "title": "Part 1: Lirafugratinib 40 mg QD"
+            },
+            {
+              "id": "OG007",
+              "title": "Part 1: Lirafugratinib 50 mg QD"
+            },
+            {
+              "id": "OG008",
+              "title": "Part 1: Lirafugratinib 60 mg QD"
+            },
+            {
+              "id": "OG009",
+              "title": "Part 1: Lirafugratinib 50 mg QDi"
+            },
+            {
+              "id": "OG010",
+              "title": "Part 1: Lirafugratinib 60 mg QDi"
+            },
+            {
+              "id": "OG011",
+              "title": "Part 1: Lirafugratinib 70 mg QDi"
+            },
+            {
+              "id": "OG012",
+              "title": "Part 1: Lirafugratinib 90 mg QDi"
+            },
+            {
+              "id": "OG013",
+              "title": "Part 1: Lirafugratinib 100 mg QDi"
+            },
+            {
+              "id": "OG014",
+              "title": "Parts 1/2/3/4: Lirafugratinib 70 mg QD"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "category": "Participants with any AE",
+              "value": "4"
+            },
+            {
+              "groupId": "OG001",
+              "category": "Participants with any AE",
+              "value": "3"
+            },
+            {
+              "groupId": "OG002",
+              "category": "Participants with any AE",
+              "value": "7"
+            },
+            {
+              "groupId": "OG003",
+              "category": "Participants with any AE",
+              "value": "3"
+            },
+            {
+              "groupId": "OG004",
+              "category": "Participants with any AE",
+              "value": "9"
+            },
+            {
+              "groupId": "OG005",
+              "category": "Participants with any AE",
+              "value": "11"
+            },
+            {
+              "groupId": "OG006",
+              "category": "Participants with any AE",
+              "value": "11"
+            },
+            {
+              "groupId": "OG007",
+              "category": "Participants with any AE",
+              "value": "12"
+            },
+            {
+              "groupId": "OG008",
+              "category": "Participants with any AE",
+              "value": "4"
+            },
+            {
+              "groupId": "OG009",
+              "category": "Participants with any AE",
+              "value": "11"
+            },
+            {
+              "groupId": "OG010",
+              "category": "Participants with any AE",
+              "value": "6"
+            },
+            {
+              "groupId": "OG011",
+              "category": "Participants with any AE",
+              "value": "9"
+            },
+            {
+              "groupId": "OG012",
+              "category": "Participants with any AE",
+              "value": "9"
+            },
+            {
+              "groupId": "OG013",
+              "category": "Participants with any AE",
+              "value": "6"
+            },
+            {
+              "groupId": "OG014",
+              "category": "Participants with any AE",
+              "value": "385"
+            },
+            {
+              "groupId": "OG000",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG001",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG002",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG003",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG004",
+              "category": "Participants with any SAE",
+              "value": "2"
+            },
+            {
+              "groupId": "OG005",
+              "category": "Participants with any SAE",
+              "value": "4"
+            },
+            {
+              "groupId": "OG006",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG007",
+              "category": "Participants with any SAE",
+              "value": "6"
+            },
+            {
+              "groupId": "OG008",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG009",
+              "category": "Participants with any SAE",
+              "value": "4"
+            },
+            {
+              "groupId": "OG010",
+              "category": "Participants with any SAE",
+              "value": "2"
+            },
+            {
+              "groupId": "OG011",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG012",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG013",
+              "category": "Participants with any SAE",
+              "value": "1"
+            },
+            {
+              "groupId": "OG014",
+              "category": "Participants with any SAE",
+              "value": "107"
+            }
+          ],
+          "analyses": []
+        },
+        {
+          "title": "Parts 1, 2, 3: Objective Response Rate (ORR) Assessed by Independent Review Committee (IRC) Per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1",
+          "timeFrame": "Up to approximately 44 months",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Lirafugratinib 70mg QD: CCA f/r FN CP"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "value": "46.5",
+              "lowerLimit": "37.1",
+              "upperLimit": "56.1"
+            }
+          ],
+          "analyses": []
+        },
+        {
+          "title": "Part 4: Number of Participants With Dose Modifications",
+          "timeFrame": "Up to approximately 44 months",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Lirafugratinib 70 mg QD: CCA"
+            },
+            {
+              "id": "OG001",
+              "title": "Lirafugratinib 70 mg QD: Non-CCA"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "category": "Number of participants with dose reduction",
+              "value": "5"
+            },
+            {
+              "groupId": "OG001",
+              "category": "Number of participants with dose reduction",
+              "value": "0"
+            },
+            {
+              "groupId": "OG000",
+              "category": "Number of participants with dose interruption",
+              "value": "26"
+            },
+            {
+              "groupId": "OG001",
+              "category": "Number of participants with dose interruption",
+              "value": "6"
+            },
+            {
+              "groupId": "OG000",
+              "category": "Number of participants with dose discontinuation",
+              "value": "37"
+            },
+            {
+              "groupId": "OG001",
+              "category": "Number of participants with dose discontinuation",
+              "value": "8"
+            }
+          ],
+          "analyses": []
+        }
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -341,6 +635,12 @@
           "extractedBy": "api",
           "verified": false
         },
+        "postedResults": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT04526106?tab=results",
+          "sourceLabel": "ClinicalTrials.gov — posted results",
+          "extractedBy": "api",
+          "verified": false
+        },
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220425Orig1s000ltr.pdf",
           "sourceLabel": "FDA approval package",
@@ -352,12 +652,376 @@
         "labelName": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220425Orig1s000lbl.pdf",
           "sourceLabel": "Approved label, section 14",
-          "quote": "RLY-4008-101 (NCT04526106)",
+          "quote": "RLY-4008-101; NCT04526106)",
           "extractedBy": "regex",
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Part 1 and Part 4: Number of patients with adverse events and serious adverse events",
+            "Part 1: Determination of maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D) of RLY-4008",
+            "Part 2 and Part 3: Objective Response Rate (ORR) assessed by Independent Review Committee per RECIST v1.1",
+            "Part 4: Number of patients with dose interruptions",
+            "Part 4: Number of patients with dose reductions",
+            "Part 4: Number of patients with dose discontinuations"
+          ],
+          "newValue": [
+            "Parts 1, 2, 3, 4: Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+            "Parts 1, 2, 3: Objective Response Rate (ORR) Assessed by Independent Review Committee (IRC) Per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1",
+            "Part 4: Number of Participants With Dose Modifications"
+          ],
+          "detectedAt": "2026-12-06T08:54:42.100Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Part 1: FGFR2 gene status in plasma circulating tumor deoxyribonucleic acid (ctDNA) and tumor tissue",
+            "Part 1: Duration of Response (DOR) assessed by Investigator per RECIST v1.1",
+            "Part 1: Disease Control Rate (DCR) as assessed by Investigator per RECIST v1.1",
+            "Part 1, Part 2, and Part 3: Objective Response Rate (ORR) as assessed by Investigator per RECIST v1.1",
+            "Pharmacokinetic parameters including maximum plasma drug concentration (Cmax)",
+            "Pharmacokinetic parameters including area under the plasma concentration versus time curve (AUC)",
+            "Pharmacokinetic parameters including half-life (t1/2)",
+            "Part 1: Pharmacodynamic parameters including changes in fibroblast growth factor 23 (FGF-23)",
+            "Part 1: Pharmacodynamic parameters including changes in carcinoembryonic antigen (CEA)",
+            "Part 1: Pharmacodynamic parameters including changes in cancer antigen 19-9 (CA 19-9)",
+            "Part 2 and Part 3: Duration of response (DOR) assessed by Investigator and Independent Review Committee per RECIST v1.1",
+            "Part 2 and Part 3: Progression-free survival (PFS) assessed by Investigator and Independent Review Committee per RECIST v1.1",
+            "Part 2 and Part 3: Disease control rate (DCR) assessed by Investigator and Independent Review Committee per RECIST v1.1",
+            "Part 2 and Part 3:Overall survival (OS)",
+            "Part 2 and Part 3:Change from baseline in quality of life as assessed by EORTC QLQ-C30",
+            "Part 2 and Part 3:Dose intensity",
+            "Part 2 and Part 3: Number of patients with dose interruptions",
+            "Part 2 and Part 3: Number of patients with dose reductions",
+            "Part 2 and Part 3: Number of patients with dose discontinuations",
+            "Part 2 and Part 3: Correlation between FGFR2 genotype by central tissue assessment and antitumor response, as measured by ORR"
+          ],
+          "newValue": [
+            "Parts 1, 2, 3: Duration of Response (DOR) Assessed by IRC Per RECIST v1.1",
+            "Parts 1, 2, 3: Progression-free Survival (PFS) Assessed by IRC",
+            "Parts 1, 2, 3: Disease Control Rate (DCR) Assessed by IRC Per RECIST v1.1",
+            "Parts 1, 2, 3: Overall Survival (OS)",
+            "Part 1: Number of Participants With FGFR2 Gene Alterations in Plasma Circulating Tumor Deoxyribonucleic Acid (ctDNA)",
+            "Part 1: Duration of Response (DOR) Assessed by Investigator Per RECIST v1.1",
+            "Part 1: DCR as Assessed by Investigator Per RECIST v1.1",
+            "Parts 1, 2, 3: ORR as Assessed by Investigator Per RECIST v1.1",
+            "Parts 1, 2, 3: DCR as Assessed by Investigator Per RECIST v1.1",
+            "Parts 1, 2, 3: DOR as Assessed by Investigator Per RECIST v1.1",
+            "Parts 1, 2, 3: PFS as Assessed by Investigator Per RECIST v1.1",
+            "Parts 1, 2: Maximum Plasma Drug Concentration (Cmax) of Lirafugratinib",
+            "Parts 1, 2: Area Under the Concentration-time Curve During a Dosing Interval (AUC0-T) of Lirafugratinib",
+            "Parts 1, 2: Effective Half-life (Tehf) of Lirafugratinib",
+            "Parts 1, 2, 3, 4: Change From Baseline in Fibroblast Growth Factor 23 (FGF-23)",
+            "Parts 1, 2, 3, 4: Change From Baseline in Carcinoembryonic Antigen (CEA)",
+            "Parts 1, 2, 3, 4: Change From Baseline in Cancer Antigen 19-9 (CA 19-9)",
+            "Parts 2, 3: Change From Baseline in Quality of Life as Assessed by European Organization for Research and Treatment of Cancer Core Quality of Life Questionnaire (EORTC QLQ-C30) Global Health Status Score",
+            "Parts 1, 2, 3: Actual Dose Intensity",
+            "Parts 1, 2, 3: ORR by FGFR2 Genotype",
+            "Parts 1, 2, 3, 4: Number of Participants With Dose Modifications"
+          ],
+          "detectedAt": "2026-12-06T08:54:42.100Z"
+        },
+        {
+          "field": "postedResults",
+          "newValue": [
+            {
+              "title": "Parts 1, 2, 3, 4: Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+              "timeFrame": "From date of first dose to 30 days after date of last dose (Up to approximately 45 months)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Part 1: Lirafugratinib 20 mg BID"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Part 1: Lirafugratinib 30 mg BID"
+                },
+                {
+                  "id": "OG002",
+                  "title": "Part 1: Lirafugratinib 50 mg BID"
+                },
+                {
+                  "id": "OG003",
+                  "title": "Part 1: Lirafugratinib 100 mg BID"
+                },
+                {
+                  "id": "OG004",
+                  "title": "Part 1: Lirafugratinib 20 mg QD"
+                },
+                {
+                  "id": "OG005",
+                  "title": "Part 1: Lirafugratinib 30 mg QD"
+                },
+                {
+                  "id": "OG006",
+                  "title": "Part 1: Lirafugratinib 40 mg QD"
+                },
+                {
+                  "id": "OG007",
+                  "title": "Part 1: Lirafugratinib 50 mg QD"
+                },
+                {
+                  "id": "OG008",
+                  "title": "Part 1: Lirafugratinib 60 mg QD"
+                },
+                {
+                  "id": "OG009",
+                  "title": "Part 1: Lirafugratinib 50 mg QDi"
+                },
+                {
+                  "id": "OG010",
+                  "title": "Part 1: Lirafugratinib 60 mg QDi"
+                },
+                {
+                  "id": "OG011",
+                  "title": "Part 1: Lirafugratinib 70 mg QDi"
+                },
+                {
+                  "id": "OG012",
+                  "title": "Part 1: Lirafugratinib 90 mg QDi"
+                },
+                {
+                  "id": "OG013",
+                  "title": "Part 1: Lirafugratinib 100 mg QDi"
+                },
+                {
+                  "id": "OG014",
+                  "title": "Parts 1/2/3/4: Lirafugratinib 70 mg QD"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "category": "Participants with any AE",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "category": "Participants with any AE",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG002",
+                  "category": "Participants with any AE",
+                  "value": "7"
+                },
+                {
+                  "groupId": "OG003",
+                  "category": "Participants with any AE",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG004",
+                  "category": "Participants with any AE",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG005",
+                  "category": "Participants with any AE",
+                  "value": "11"
+                },
+                {
+                  "groupId": "OG006",
+                  "category": "Participants with any AE",
+                  "value": "11"
+                },
+                {
+                  "groupId": "OG007",
+                  "category": "Participants with any AE",
+                  "value": "12"
+                },
+                {
+                  "groupId": "OG008",
+                  "category": "Participants with any AE",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG009",
+                  "category": "Participants with any AE",
+                  "value": "11"
+                },
+                {
+                  "groupId": "OG010",
+                  "category": "Participants with any AE",
+                  "value": "6"
+                },
+                {
+                  "groupId": "OG011",
+                  "category": "Participants with any AE",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG012",
+                  "category": "Participants with any AE",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG013",
+                  "category": "Participants with any AE",
+                  "value": "6"
+                },
+                {
+                  "groupId": "OG014",
+                  "category": "Participants with any AE",
+                  "value": "385"
+                },
+                {
+                  "groupId": "OG000",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG001",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG002",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG003",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG004",
+                  "category": "Participants with any SAE",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG005",
+                  "category": "Participants with any SAE",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG006",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG007",
+                  "category": "Participants with any SAE",
+                  "value": "6"
+                },
+                {
+                  "groupId": "OG008",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG009",
+                  "category": "Participants with any SAE",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG010",
+                  "category": "Participants with any SAE",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG011",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG012",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG013",
+                  "category": "Participants with any SAE",
+                  "value": "1"
+                },
+                {
+                  "groupId": "OG014",
+                  "category": "Participants with any SAE",
+                  "value": "107"
+                }
+              ],
+              "analyses": []
+            },
+            {
+              "title": "Parts 1, 2, 3: Objective Response Rate (ORR) Assessed by Independent Review Committee (IRC) Per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1",
+              "timeFrame": "Up to approximately 44 months",
+              "paramType": "NUMBER",
+              "unitOfMeasure": "percentage of participants",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Lirafugratinib 70mg QD: CCA f/r FN CP"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "46.5",
+                  "lowerLimit": "37.1",
+                  "upperLimit": "56.1"
+                }
+              ],
+              "analyses": []
+            },
+            {
+              "title": "Part 4: Number of Participants With Dose Modifications",
+              "timeFrame": "Up to approximately 44 months",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Lirafugratinib 70 mg QD: CCA"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Lirafugratinib 70 mg QD: Non-CCA"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "category": "Number of participants with dose reduction",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "category": "Number of participants with dose reduction",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG000",
+                  "category": "Number of participants with dose interruption",
+                  "value": "26"
+                },
+                {
+                  "groupId": "OG001",
+                  "category": "Number of participants with dose interruption",
+                  "value": "6"
+                },
+                {
+                  "groupId": "OG000",
+                  "category": "Number of participants with dose discontinuation",
+                  "value": "37"
+                },
+                {
+                  "groupId": "OG001",
+                  "category": "Number of participants with dose discontinuation",
+                  "value": "8"
+                }
+              ],
+              "analyses": []
+            }
+          ],
+          "detectedAt": "2026-12-06T08:54:42.100Z"
+        }
+      ]
     },
     {
       "id": "refocus202",
@@ -517,5 +1181,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:38:18.794Z"
+  "lastIngestedAt": "2026-12-06T08:54:42.100Z"
 }

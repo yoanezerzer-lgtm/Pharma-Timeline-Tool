@@ -6,15 +6,6 @@
   "sponsor": "AbbVie Inc.",
   "mechanism": "Selective Janus kinase (JAK1) inhibitor",
   "pharmacology": {
-    "drugClass": {
-      "name": "Janus Kinase Inhibitor",
-      "provenance": {
-        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22NDA211675%22&limit=1",
-        "sourceLabel": "openFDA: Established Pharmacologic Class",
-        "extractedBy": "api",
-        "verified": false
-      }
-    },
     "sections": [
       {
         "number": "12.1",
@@ -974,15 +965,67 @@
           "summary": {
             "title": "Giant Cell Arteritis",
             "paragraphs": [
-              "Giant cell arteritis is a disorder that causes inflammation of your arteries, usually in the scalp, neck, and arms. It narrows the arteries, which keeps blood from flowing well. Giant cell arteritis often occurs with another disorder called polymyalgia rheumatica. Both are more common in women than in men. They almost always affect people over the age of 50.",
-              "Early symptoms of giant cell arteritis resemble the flu: fatigue, loss of appetite, and fever. Other symptoms include:",
-              "• Headaches",
-              "• Pain and tenderness over the temples",
-              "• Double vision or visual loss, dizziness",
-              "• Problems with coordination and balance",
-              "• Pain in your jaw and tongue",
-              "Your doctor will make the diagnosis based on your medical history, symptoms, and a physical exam. There is no specific test for giant cell arteritis, but you may have tests that measure inflammation.",
-              "Treatment is usually with corticosteroids. Early treatment is important; otherwise there is a risk of permanent vision loss or stroke. However, when properly treated, giant cell arteritis rarely comes back.",
+              "What is giant cell arteritis (GCA)?",
+              "Giant cell arteritis (GCA) is a type of vasculitis, a group of diseases that cause inflammation (swelling) of your blood vessels. Your blood vessels are thin tubes that carry blood through your body. GCA most often affects the arteries in your scalp and head, especially near your temples. GCA used to be called temporal arteritis.",
+              "GCA can also affect your aorta and its main branches. Your aorta is the main artery carrying blood from the heart to the rest of your body. Swelling in your aorta can narrow the affected arteries and reduce blood flow.",
+              "What causes giant cell arteritis (GCA)?",
+              "The cause of GCA is unknown. Your immune system, genes, and age may play a role.",
+              "Who is more likely to develop giant cell arteritis (GCA)?",
+              "GCA often occurs with another disorder called polymyalgia rheumatica. Polymyalgia rheumatica causes pain and stiffness in the shoulders, upper arms, hips, and sometimes the neck. Certain factors may make you more likely to develop these conditions:",
+              "• Your age. These conditions almost always affect people over age 50. They are most common in people in their late 60s and 70s.",
+              "• Your sex. These conditions are more common in women than in men.",
+              "• Your racial or ethnic background. These conditions are more common in White people, especially those with Northern European ancestry. But people of any racial or ethnic background can develop them.",
+              "What are the symptoms of giant cell arteritis (GCA)?",
+              "Symptoms may start slowly or suddenly. Common symptoms include:",
+              "• A new headache that may be severe, especially near the temples",
+              "• Pain in your jaw, especially when you chew",
+              "• Double vision, blurred vision, or vision loss",
+              "• Fatigue",
+              "• Fever",
+              "• Scalp tenderness",
+              "• Loss of appetite",
+              "• Losing weight without trying",
+              "Get medical care right away if you have any changes in your vision. Without quick treatment, GCA can cause permanent vision loss.",
+              "How is giant cell arteritis (GCA) diagnosed?",
+              "There is no single test for GCA. To find out if you have GCA, your health care provider:",
+              "• Will ask about your medical history and symptoms",
+              "• Will do a physical exam",
+              "• May check the arteries near your temples for swelling, tenderness, or a weak pulse",
+              "• May order some tests, such as:",
+              "• Blood tests that check for inflammation, such as erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP) tests.",
+              "• A temporal artery biopsy in which a small piece of an artery near your temple is removed. It is checked under a microscope for signs of inflammation.",
+              "• Imaging tests, such as an ultrasound, MRI, CT, or PET scan. These tests check for inflammation in your blood vessels.",
+              "If your provider thinks you have GCA, they may start treatment before all the test results are ready. Starting treatment quickly can help prevent vision loss.",
+              "What are the treatments for giant cell arteritis (GCA)?",
+              "GCA is usually treated with a high dose of corticosteroid medicine, which reduces inflammation. Treatment may continue for a year or longer. After your symptoms improve, your provider will slowly lower the dose.",
+              "Corticosteroids can cause side effects, especially when taken for a long time. Possible side effects include:",
+              "• Weakened bones",
+              "• Increased risk of infection",
+              "• Mood changes",
+              "• Trouble sleeping",
+              "• High blood pressure",
+              "• Cataracts or glaucoma",
+              "• Diabetes",
+              "• Weight gain",
+              "• Swelling",
+              "• Muscle weakness",
+              "Your provider will monitor you for side effects. They may also suggest ways to protect your bones.",
+              "Symptoms may return when the corticosteroid dose is lowered or the medicine is stopped. If this happens, your provider may change your treatment to another type of medicine that can reduce inflammation.",
+              "What other problems can giant cell arteritis (GCA) cause?",
+              "GCA can weaken the wall of the aorta and cause a bulge called an aneurysm. It can also cause a stroke or other blood vessel problems. Your provider may use blood tests to check for inflammation and imaging tests to look for changes in your blood vessels.",
+              "You may need to see specialists to help manage your care, such as:",
+              "• An ophthalmologist, a doctor who specializes in eye diseases",
+              "• A neurologist, a doctor who specializes in diseases of the brain and nervous system",
+              "• A rheumatologist, a doctor who specializes in autoimmune and other diseases of the bones, joints, and muscles",
+              "You may also need to see other specialists, depending on which blood vessels are affected.",
+              "Can giant cell arteritis (GCA) be prevented?",
+              "There is no known way to prevent GCA.",
+              "You can help manage some of your symptoms by:",
+              "• Taking your medicine as prescribed",
+              "• Eating a healthy, balanced diet",
+              "• Staying physically active",
+              "• Keeping your follow-up appointments",
+              "• Telling your provider about returning or new symptoms",
               "NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
             ],
             "provenance": {
@@ -1014,8 +1057,8 @@
       "reviewOffice": {
         "name": "Office of Immunology and Inflammation",
         "provenance": {
-          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s034,218347Orig1s008ltr.pdf",
-          "sourceLabel": "Approval letter (SUPPL-34), signature",
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+          "sourceLabel": "Approval letter (SUPPL-37), signature",
           "quote": "Division of Rheumatology and Transplant Medicine Office of Immunology and Inflammation Office of New Drugs Center for Drug Evaluation and Research",
           "extractedBy": "regex",
           "verified": false
@@ -18406,7 +18449,7 @@
       "briefTitle": "An Observational Study to Evaluate Effectiveness and Safety of Upadacitinib in Chinese Adult Participants With Moderate to Severely Active Ulcerative Colitis (UC)",
       "phase": "NA",
       "roles": [],
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "sponsor": "AbbVie",
       "studyType": "OBSERVATIONAL",
       "conditions": [
@@ -18487,7 +18530,14 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "RECRUITING",
+          "newValue": "ACTIVE_NOT_RECRUITING",
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        }
+      ]
     },
     {
       "id": "jump-up-aa-jp",
@@ -19131,10 +19181,10 @@
       "protocolNumber": "P26-178",
       "acronym": "RAMpUp",
       "title": "A Prospective, Observational Study to Evaluate the Effectiveness of Upadacitinib and Biologics on the Achievement of Minimal Disease Activity in Patients With Moderate-to-severe Atopic Dermatitis (RAMpUp)",
-      "briefTitle": "Effectiveness of Upadacitinib and Biologics for the Achievement of Minimal Disease Activity in Adults With Moderate-to-Severe Atopic Dermatitis (RAMpUp)",
+      "briefTitle": "Effectiveness of Upadacitinib or Biologics for the Achievement of Minimal Disease Activity in Adults With Moderate-to-Severe Atopic Dermatitis (RAMpUp)",
       "phase": "NA",
       "roles": [],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "sponsor": "AbbVie",
       "studyType": "OBSERVATIONAL",
       "conditions": [
@@ -19147,15 +19197,15 @@
         }
       ],
       "startDate": {
-        "value": "2026-09-30",
+        "value": "2026-10-29",
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2028-07-01",
+        "value": "2029-04-01",
         "precision": "month"
       },
       "completionDate": {
-        "value": "2029-03-01",
+        "value": "2029-04-01",
         "precision": "month"
       },
       "enrollment": {
@@ -19181,7 +19231,7 @@
         }
       ],
       "primaryEndpoints": [
-        "Percentage of Participants Achieving Minimal Disease Activity (MDA)"
+        "Percentage of Participants Achieving Minimal Disease Activity (MDA) defined as achieving an Eczema Area and Severity Index (EASI) score ≤ 3 and a Worst Pruritus Numerical Rating Scale (WP-NRS) of <=1."
       ],
       "secondaryEndpoints": [],
       "metPrimaryEndpoint": null,
@@ -19220,7 +19270,66 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "briefTitle",
+          "previousValue": "Effectiveness of Upadacitinib and Biologics for the Achievement of Minimal Disease Activity in Adults With Moderate-to-Severe Atopic Dermatitis (RAMpUp)",
+          "newValue": "Effectiveness of Upadacitinib or Biologics for the Achievement of Minimal Disease Activity in Adults With Moderate-to-Severe Atopic Dermatitis (RAMpUp)",
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        },
+        {
+          "field": "status",
+          "previousValue": "NOT_YET_RECRUITING",
+          "newValue": "RECRUITING",
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2026-09-30",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-10-29",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        },
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2028-07-01",
+            "precision": "month"
+          },
+          "newValue": {
+            "value": "2029-04-01",
+            "precision": "month"
+          },
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2029-03-01",
+            "precision": "month"
+          },
+          "newValue": {
+            "value": "2029-04-01",
+            "precision": "month"
+          },
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Percentage of Participants Achieving Minimal Disease Activity (MDA)"
+          ],
+          "newValue": [
+            "Percentage of Participants Achieving Minimal Disease Activity (MDA) defined as achieving an Eczema Area and Severity Index (EASI) score ≤ 3 and a Worst Pruritus Numerical Rating Scale (WP-NRS) of <=1."
+          ],
+          "detectedAt": "2026-12-06T08:57:06.475Z"
+        }
+      ]
     },
     {
       "id": "m26-032",
@@ -20082,6 +20191,44 @@
         "extractedBy": "api",
         "verified": false
       }
+    },
+    {
+      "id": "fda-suppl-37",
+      "type": "FDA_SUPPLEMENT",
+      "region": "US",
+      "date": {
+        "value": "2026-11-23",
+        "precision": "day"
+      },
+      "label": "Supplement approved — labeling",
+      "shortLabel": "+Labeling",
+      "description": "Labeling",
+      "submissionNumber": "SUPPL-37",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22NDA211675%22&limit=1",
+        "sourceLabel": "openFDA Drugs@FDA",
+        "extractedBy": "api",
+        "verified": false
+      }
+    },
+    {
+      "id": "fda-suppl-32",
+      "type": "FDA_SUPPLEMENT",
+      "region": "US",
+      "date": {
+        "value": "2026-11-23",
+        "precision": "day"
+      },
+      "label": "Supplement approved — efficacy",
+      "shortLabel": "+Efficacy",
+      "description": "Efficacy",
+      "submissionNumber": "SUPPL-32",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22NDA211675%22&limit=1",
+        "sourceLabel": "openFDA Drugs@FDA",
+        "extractedBy": "api",
+        "verified": false
+      }
     }
   ],
   "sources": [
@@ -20153,190 +20300,202 @@
     },
     {
       "id": "doc-10",
+      "label": "Letter (SUPPL-37)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+      "type": "fda_review"
+    },
+    {
+      "id": "doc-11",
       "label": "Label (SUPPL-29)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675Orig1s029lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-11",
+      "id": "doc-12",
       "label": "Letter (SUPPL-29)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s029ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-12",
+      "id": "doc-13",
       "label": "Letter (SUPPL-4)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/211675Orig1s004ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-13",
+      "id": "doc-14",
       "label": "Label (SUPPL-4)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211675s004lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-14",
+      "id": "doc-15",
       "label": "Review (SUPPL-4)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/211675Orig1s004.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-15",
+      "id": "doc-16",
       "label": "Label (SUPPL-27)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675s027,218347s002lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-16",
+      "id": "doc-17",
       "label": "Letter (SUPPL-27)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s027; 218347Orig1s002ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-17",
+      "id": "doc-18",
       "label": "Letter (SUPPL-19)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/211675Orig1s019ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-18",
+      "id": "doc-19",
       "label": "Label (SUPPL-19)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211675s019lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-19",
+      "id": "doc-20",
       "label": "Label (SUPPL-2)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/211675s002s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-20",
+      "id": "doc-21",
       "label": "Letter (SUPPL-2)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/211675Orig1s002,s005ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-21",
+      "id": "doc-22",
       "label": "Label (SUPPL-25)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675s025lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-22",
+      "id": "doc-23",
       "label": "Letter (SUPPL-25)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s025ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-23",
+      "id": "doc-24",
       "label": "Letter (SUPPL-17)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/211675Orig1s017ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-24",
+      "id": "doc-25",
       "label": "Label (SUPPL-17)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211675s017lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-25",
+      "id": "doc-26",
       "label": "Label (SUPPL-15)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/211675s015lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-26",
+      "id": "doc-27",
       "label": "Letter (SUPPL-15)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/211675Orig1s015ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-27",
+      "id": "doc-28",
       "label": "Label (SUPPL-21)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2024/211675s021s022lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-28",
+      "id": "doc-29",
       "label": "Letter (SUPPL-21)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2024/211675Orig1s021, s022ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-29",
+      "id": "doc-30",
       "label": "Letter (SUPPL-7)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/211675Orig1s007ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-30",
+      "id": "doc-31",
       "label": "Label (SUPPL-7)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211675s007lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-31",
+      "id": "doc-32",
       "label": "Label (SUPPL-5)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2021/211675s002s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-32",
+      "id": "doc-33",
       "label": "Letter (SUPPL-5)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2021/211675Orig1s002,s005ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-33",
+      "id": "doc-34",
       "label": "Label (SUPPL-28)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211675Orig1s028,218347Orig1s005lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-34",
+      "id": "doc-35",
       "label": "Letter (SUPPL-28)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211675Orig1s028,218347Orig1s005Correctedltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-35",
+      "id": "doc-36",
       "label": "Label (SUPPL-3)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/211675s003lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-36",
+      "id": "doc-37",
       "label": "Letter (SUPPL-3)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/211675Orig1s003ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-37",
+      "id": "doc-38",
       "label": "Letter (SUPPL-34)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s034,218347Orig1s008ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-38",
+      "id": "doc-39",
       "label": "Label (SUPPL-34)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347Orig1s008,211675Orig1s034lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-39",
+      "id": "doc-40",
       "label": "Label (SUPPL-1)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2020/211675s001lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-40",
+      "id": "doc-41",
       "label": "Letter (SUPPL-1)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/appletter/2020/211675Orig1s001ltr.pdf",
       "type": "fda_review"
+    },
+    {
+      "id": "doc-42",
+      "label": "Letter (SUPPL-32)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032,218347Orig1s006,211675Orig1s037,218347Orig1s011ltr.pdf",
+      "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:15:28.077Z"
+  "lastIngestedAt": "2026-12-06T08:57:06.475Z"
 }

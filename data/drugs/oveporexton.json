@@ -185,7 +185,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -1093,6 +1096,99 @@
           "detectedAt": "2026-10-31T18:54:47.210Z"
         }
       ]
+    },
+    {
+      "id": "reallight",
+      "nctId": "NCT07973251",
+      "protocolNumber": "TAK-861-4010",
+      "acronym": "RealLight",
+      "title": "An Observational, Longitudinal, Decentralized Phase 4 Study Evaluating the Use and Effectiveness of Oveporexton for the Treatment of Narcolepsy Type 1 in a Real-World Population",
+      "briefTitle": "A Study of Oveporexton in Everyday Care for Adults With Narcolepsy Type 1 in the United States ( RealLight )",
+      "phase": "NA",
+      "roles": [],
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Takeda",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "OBSERVATIONAL",
+      "conditions": [
+        "Narcolepsy Type 1"
+      ],
+      "startDate": {
+        "value": "2027-01-19",
+        "precision": "day"
+      },
+      "primaryCompletionDate": {
+        "value": "2030-06-30",
+        "precision": "day"
+      },
+      "completionDate": {
+        "value": "2030-06-30",
+        "precision": "day"
+      },
+      "enrollment": {
+        "count": 500,
+        "type": "ESTIMATED"
+      },
+      "design": {},
+      "population": {
+        "minAge": "18 Years",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Participants with NT1",
+          "description": "Participants aged 18 years or older, residing in the United States (US), with a clinician-confirmed diagnosis of narcolepsy type 1 (NT1), who have been prescribed oveporexton and plan to initiate treatment within 14 days of dispensing will be enrolled. Participants will complete electronic surveys for up to 24 months to provide information on treatment perceptions, experiences, and patient-reported outcomes (PRO). With appropriate consent, medical records, specialty pharmacy records, and medical and pharmacy claims data will be collected and linked to survey data for analysis."
+        }
+      ],
+      "primaryEndpoints": [
+        "Change From Baseline in Epworth Sleepiness Scale (ESS)"
+      ],
+      "secondaryEndpoints": [
+        "Change from Baseline in Number of Generalized Cataplexy Events in the Last 7 Days",
+        "Change from Baseline in Number of Partial Cataplexy Events in the Last 7 Days",
+        "Change from Baseline in Number of Cataplexy-free Days Among the Last 7 Days",
+        "Narcolepsy Symptoms Measured by the Patient Global Impression of Change (PGI-C)",
+        "Change From Baseline in Functional Impacts of Narcolepsy Instrument (FINI) Domain Scores"
+      ],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07973251",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07973251",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07973251",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07973251",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07973251",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
     }
   ],
   "milestones": [
@@ -1136,5 +1232,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-09T20:09:58.710Z"
+  "lastIngestedAt": "2026-12-06T08:55:09.126Z"
 }

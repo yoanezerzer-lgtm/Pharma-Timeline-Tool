@@ -160,7 +160,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "INTRATHECAL"
+      ]
     }
   },
   "trials": [
@@ -315,6 +318,118 @@
       "changeLog": []
     },
     {
+      "id": "astro-axd",
+      "nctId": "NCT07960355",
+      "protocolNumber": "Astro-AxD",
+      "acronym": "Astro-AxD",
+      "title": "Observational Study of People Living With Alexander Disease Treated With Zilganersen (Astro-AxD)",
+      "briefTitle": "Observational Study of People Living With Alexander Disease Treated With Zilganersen (Astro-AxD)",
+      "phase": "NA",
+      "roles": [],
+      "status": "RECRUITING",
+      "sponsor": "Ionis Pharmaceuticals, Inc.",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "OBSERVATIONAL",
+      "conditions": [
+        "Alexander Disease"
+      ],
+      "conditionMesh": [
+        {
+          "id": "D038261",
+          "term": "Alexander Disease"
+        }
+      ],
+      "startDate": {
+        "value": "2026-10-08",
+        "precision": "day"
+      },
+      "primaryCompletionDate": {
+        "value": "2030-09-01",
+        "precision": "month"
+      },
+      "completionDate": {
+        "value": "2030-09-01",
+        "precision": "month"
+      },
+      "enrollment": {
+        "count": 80,
+        "type": "ESTIMATED"
+      },
+      "design": {},
+      "population": {
+        "minAge": "0 Years",
+        "maxAge": "100 Years",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Cohort 1: Participants Treated With Zilganersen"
+        }
+      ],
+      "primaryEndpoints": [
+        "Proportion of Participants Demonstrating Stabilization or Improvement on the Alexander Disease Patient Domain Impression of Change (AxD-PDIC) Item Corresponding to the Participant's Self/Caregiver-Identified Most Bothersome Symptom"
+      ],
+      "secondaryEndpoints": [
+        "Proportion Demonstrating stabilization on the Corresponding AxD-PDIC Most-Bothersome-Symptom Item",
+        "Proportion Demonstrating Improvement on the Corresponding AxD-PDIC Most-Bothersome-Symptom Item",
+        "Change in Bother for Each AxD Symptom Domain: Gross Motor, Fine Motor, Swallowing, Nausea/Vomiting/Heartburn, Constipation, Orthostatic Symptoms, Urinary Problems, Communication, Intellectual Disability, Behavior, Seizures, and Sleep Disturbances",
+        "Proportion Demonstrating Stabilization/Improvement in Motor Function Using Age-Appropriate Patient-Reported Outcome Measurement Information System (PROMIS) Physical-Function and Upper-Extremity Measures for Participants Age 5 Years and Older",
+        "Proportion Demonstrating Stabilization/Improvement in Communication Function Using Functional Outcomes on Communication Under Six (FOCUS-34)-Parent for Participants up to 7 Years of Age",
+        "For Participants Aged 0-4 Years, Proportion Attaining Development Milestones in Gross Motor, Fine Motor, Communication, and Academic Skills",
+        "Change in Cognitive Functioning Using Pediatric Quality of Life Inventory (PedsQL) Infant Core Scales (0-24 months of Age at Study Entry) or PedsQL Cognitive Function (25 Months of Age or Older at Study Entry",
+        "Change in Behavior Using the Emotional-Function Domain of PedsQL Infant Core Scales (0-24 Months of Age at Study Entry) or PedsQL Generic Core Scales (25 Months of Age or Older at Study Entry).",
+        "Proportion Demonstrating Improvement in Health-Related Quality of Life (HRQoL) and Health using PedsQL Generic Core Scales (25 Months of Age or Older at Study Entry",
+        "Change in Gastrointestinal (GI) Symptoms and Swallowing Difficulty Categorized by GI Medication and/or Feeding-Tube Use",
+        "Seizure Frequency",
+        "Number of Times and Days Hospitalized, in the Intensive Care Unit (ICU), and in the Emergency Room",
+        "Change in Activities of Daily LIiving",
+        "Association Between AxD-PDIC Stabilization/Improvement and Baseline Participant/Disease Characteristics, Disease Duration, Symptoms, HRQoL, Communication, Cognition, Symptom Bother, and Motor Function",
+        "Months From Initial Symptom Onset to AxD Diagnosis",
+        "Change in Presence of AxD Symptoms From Initial Presentation to AxD Diagnosis",
+        "Change in Presence of AxD Symptoms From AxD Diagnosis to Zilganersen Treatment",
+        "Annual Health-Care Resource Utilization From Initial Symptoms to Diagnosis, Diagnosis to Zilganersen Treatment, and Treatment to 6 Months, 1 Year, and 2 Years Post-Treatment"
+      ],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960355",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960355",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960355",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960355",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07960355",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
+    },
+    {
       "id": "ion373-e01",
       "nctId": "NCT07487389",
       "protocolNumber": "ION373-E01",
@@ -425,5 +540,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:40:32.320Z"
+  "lastIngestedAt": "2026-12-06T08:57:34.902Z"
 }

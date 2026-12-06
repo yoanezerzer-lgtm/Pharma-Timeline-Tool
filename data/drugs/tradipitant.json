@@ -119,7 +119,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -2038,7 +2041,7 @@
       "briefTitle": "A Study to Evaluate Tradipitant on Treating Nausea and Vomiting Induced by GLP-1R Agonist Use",
       "phase": "PHASE3",
       "roles": [],
-      "status": "RECRUITING",
+      "status": "COMPLETED",
       "sponsor": "Vanda Pharmaceuticals",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -2065,16 +2068,16 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2026-12-01",
+        "value": "2026-09-15",
         "precision": "day"
       },
       "completionDate": {
-        "value": "2026-12-01",
+        "value": "2026-09-15",
         "precision": "day"
       },
       "enrollment": {
-        "count": 280,
-        "type": "ESTIMATED"
+        "count": 376,
+        "type": "ACTUAL"
       },
       "design": {
         "allocation": "RANDOMIZED",
@@ -2144,7 +2147,50 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "RECRUITING",
+          "newValue": "COMPLETED",
+          "detectedAt": "2026-12-06T08:56:56.342Z"
+        },
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2026-12-01",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-09-15",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-06T08:56:56.342Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2026-12-01",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-09-15",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-06T08:56:56.342Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 280,
+            "type": "ESTIMATED"
+          },
+          "newValue": {
+            "count": 376,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-06T08:56:56.342Z"
+        }
+      ]
     },
     {
       "id": "vp-vly-686-3303",
@@ -2266,5 +2312,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:40:02.086Z"
+  "lastIngestedAt": "2026-12-06T08:56:56.342Z"
 }
