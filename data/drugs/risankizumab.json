@@ -7,11 +7,12 @@
   "mechanism": "Interleukin-23 (p19 subunit) antagonist",
   "pharmacology": {
     "drugClass": {
-      "name": "Interleukin-23 Antagonist",
+      "name": "interleukin-23 antagonist",
       "provenance": {
-        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22BLA761105%22&limit=1",
-        "sourceLabel": "openFDA: Established Pharmacologic Class",
-        "extractedBy": "api",
+        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761105s053lbl.pdf",
+        "sourceLabel": "Label (SUPPL-53), Highlights",
+        "quote": "SKYRIZI is an interleukin-23 antagonist indicated",
+        "extractedBy": "regex",
         "verified": false
       }
     },
@@ -548,7 +549,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "INJECTION"
+      ]
     }
   },
   "trials": [
@@ -8702,17 +8706,7 @@
       "title": "A Phase 3, Multicenter, Randomized, Efficacy Assessor-Blinded Study of Risankizumab Compared to Ustekinumab for the Treatment of Adult Subjects With Moderate to Severe Crohn's Disease Who Have Failed Anti-TNF Therapy",
       "briefTitle": "Study Comparing Intravenous (IV)/Subcutaneous (SC) Risankizumab to IV/SC Ustekinumab to Assess Change in Crohn's Disease Activity Index (CDAI) in Adult Participants With Moderate to Severe Crohn's Disease (CD)",
       "phase": "PHASE3",
-      "roles": [
-        {
-          "role": "SUPPORTIVE",
-          "provenance": {
-            "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761105Orig1s009,s010.pdf",
-            "sourceLabel": "FDA review (cited, not in a label section 14 indication span)",
-            "extractedBy": "rule",
-            "verified": false
-          }
-        }
-      ],
+      "roles": [],
       "status": "ACTIVE_NOT_RECRUITING",
       "sponsor": "AbbVie",
       "studyType": "INTERVENTIONAL",
@@ -8814,7 +8808,24 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "roles",
+          "previousValue": [
+            {
+              "role": "SUPPORTIVE",
+              "provenance": {
+                "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761105Orig1s009,s010.pdf",
+                "sourceLabel": "FDA review (cited, not in a label section 14 indication span)",
+                "extractedBy": "rule",
+                "verified": false
+              }
+            }
+          ],
+          "newValue": [],
+          "detectedAt": "2026-12-13T14:30:37.364Z"
+        }
+      ]
     },
     {
       "id": "immprint",
@@ -13235,6 +13246,112 @@
       "changeLog": []
     },
     {
+      "id": "m26-615",
+      "nctId": "NCT07985354",
+      "protocolNumber": "M26-615",
+      "title": "A Phase 4, Multi-Center, Randomized Double-Blind Study of Upadacitinib Add-On to Risankizumab or Switch to Upadacitinib Monotherapy for Moderate-to-Severe Active Crohn's Disease Subjects With Risankizumab Inadequate Response",
+      "briefTitle": "A Study to Evaluate the Efficacy, Safety, and Tolerability of Upadacitinib Add-On to Risankizumab or Upadacitinib Monotherapy in Adult Participants With Crohn's Disease With Risankizumab Inadequate Response",
+      "phase": "PHASE4",
+      "roles": [],
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "AbbVie",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "INTERVENTIONAL",
+      "conditions": [
+        "Crohn's Disease"
+      ],
+      "conditionMesh": [
+        {
+          "id": "D003424",
+          "term": "Crohn Disease"
+        }
+      ],
+      "startDate": {
+        "value": "2027-01-22",
+        "precision": "day"
+      },
+      "primaryCompletionDate": {
+        "value": "2029-06-01",
+        "precision": "month"
+      },
+      "completionDate": {
+        "value": "2029-06-01",
+        "precision": "month"
+      },
+      "enrollment": {
+        "count": 120,
+        "type": "ESTIMATED"
+      },
+      "design": {
+        "allocation": "RANDOMIZED",
+        "masking": "DOUBLE",
+        "model": "PARALLEL",
+        "primaryPurpose": "TREATMENT"
+      },
+      "population": {
+        "minAge": "18 Years",
+        "maxAge": "65 Years",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Risankizumab + Upadacitinib",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be randomized to receive a risankizumab dose every 8 weeks in combination with an induction dose of upadacitinib once daily for 12 weeks followed by a lower maintenance dose once daily until week 48."
+        },
+        {
+          "label": "Upadacitinib Monotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be randomized to receive a placebo equivalent risankizumab dose every 8 weeks in combination with an induction dose of upadacitinib once daily for 12 weeks followed by a lower maintenance dose once daily until week 48."
+        }
+      ],
+      "primaryEndpoints": [
+        "Percentage of Participants With Clinical Remission Per Crohn's Disease Activity Index (CDAI)",
+        "Percentage of Participants who Achieve Endoscopic Remission",
+        "Number of Participants with Adverse Events (AEs)"
+      ],
+      "secondaryEndpoints": [],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07985354",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07985354",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07985354",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07985354",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07985354",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
+    },
+    {
       "id": "c19-882",
       "nctId": "NCT03914261",
       "protocolNumber": "C19-882",
@@ -13851,5 +13968,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-15T07:55:12.988Z"
+  "lastIngestedAt": "2026-12-13T14:30:37.364Z"
 }
