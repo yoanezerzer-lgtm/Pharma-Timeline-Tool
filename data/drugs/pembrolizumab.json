@@ -1507,12 +1507,12 @@
               "Who is more likely to develop cervical cancer?",
               "Cervical cancer is most common in people over age 30. If you have a high-risk HPV infection in your cervix, you're more likely to develop cervical cancer if you:",
               "• Have a weakened immune system because you:",
-              "• Have a disease that harms your immune system, such as HIV.",
+              "• Have a disease that harms your immune system, such as HIV",
               "• Take medicine to control your immune system, such as certain medicines to treat cancer or autoimmune diseases",
               "• Smoke tobacco or breathe secondhand smoke.",
               "• Use birth control pills or have given birth to many children.",
               "• Have obesity.",
-              "• Were exposed to a medicine called DES (diethylstilbestrol) before you were born. Between 1940-1971, DES was sometimes prescribed during pregnancy to prevent miscarriages. DES was later linked to health problems, including cervical cancer.",
+              "• Were exposed to a medicine called DES (diethylstilbestrol) before you were born. Between 1940 and 1971, DES was sometimes prescribed during pregnancy to prevent miscarriages. DES was later linked to health problems, including cervical cancer.",
               "What are the symptoms of cervical cancer?",
               "Cervical cancer usually doesn't cause symptoms when it first starts to grow. But when it does cause symptoms, they may include:",
               "• Vaginal bleeding that's not normal for you, such as bleeding after sex or between menstrual periods",
@@ -1532,8 +1532,8 @@
               "• Ask about your medical history and your family health history",
               "• Do a pelvic exam",
               "• Suggest tests to diagnose or rule out cervical cancer, including:",
-              "• Colposcopy, a procedure using a device called a colposcope, which helps your provider examine your cervix for abnormal areas",
-              "• Cervical biopsy, a procedure to remove a tissue sample from your cervix so that it can be examined under a microscope to look for signs of cancer. Most biopsies can be done in your provider's office",
+              "• Colposcopy, a procedure using a device called a colposcope, which helps your provider examine your cervix for abnormal areas.",
+              "• Cervical biopsy, a procedure to remove a tissue sample from your cervix so that it can be examined under a microscope to look for signs of cancer. Most biopsies can be done in your provider's office.",
               "What are the treatments for cervical cancer?",
               "Different treatments are available for cervical cancer. The best treatment for you depends on your health, how much cancer you have, whether it has spread, and which treatment you prefer. You may have more than one treatment, including:",
               "• Surgery to remove the cancer.",
@@ -1545,9 +1545,9 @@
               "Almost all cervical cancer can be prevented by:",
               "• HPV vaccination. HPV vaccines provide the most protection if you get them before you're exposed to HPV. So, it's best to get vaccinated before you become sexually active. Medical experts recommend vaccinating children between ages 9 and 12.",
               "• Routine cervical cancer screening. Two types of screening tests may be part of your routine health checkup. Both tests use a sample of cervical cells that your provider collects with a swab:",
-              "• A Pap smear checks for abnormal cells so they can be treated before they become cancer",
+              "• A Pap smear checks for abnormal cells so they can be treated before they become cancer.",
               "• An HPV test checks for high-risk HPV infections that can cause cancer.",
-              "• Getting the right follow-up treatment if a screening test finds abnormal cells and/or high-risk HPV.",
+              "• Getting the right follow-up treatment if a screening test finds abnormal cells or high-risk HPV.",
               "You can lower your risk for cervical cancer by not smoking. Using condoms correctly during sex lowers your risk of getting an HPV infection, but doesn't prevent it completely. Condom use has been linked to fewer cases of cervical cancer. If you or your partner is allergic to latex, you can use polyurethane condoms.",
               "NIH: National Cancer Institute"
             ],
@@ -24380,7 +24380,7 @@
           }
         }
       ],
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "sponsor": "Merck Sharp & Dohme LLC",
       "studyType": "INTERVENTIONAL",
       "conditions": [
@@ -24629,6 +24629,12 @@
             }
           ],
           "detectedAt": "2026-10-29T05:36:27.832Z"
+        },
+        {
+          "field": "status",
+          "previousValue": "ACTIVE_NOT_RECRUITING",
+          "newValue": "COMPLETED",
+          "detectedAt": "2026-12-13T14:30:13.804Z"
         }
       ]
     },
@@ -27778,8 +27784,8 @@
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/125514s59-64,69,76-83SumR.pdf",
           "sourceLabel": "FDA approval package",
-          "page": 1,
-          "quote": "on of specific companion diagnostic assays used in clinical trials for gastric cancer (in KEYNOTE-859 and KEYNOTE-811) and cervical cancer (in KEYNOTE-826) in Sections 14.10 and 14.12, respec",
+          "page": 135,
+          "quote": "h fluoropyrimidine- and platinum-containing chemotherapy was investigated in KEYNOTE-859 (NCT03675737), a multicenter, randomized, double-blind, placebo-controlled trial that enrolled 1579 pa",
           "extractedBy": "regex",
           "verified": false
         },
@@ -27936,6 +27942,14 @@
           "sourceUrl": "https://clinicaltrials.gov/study/NCT04859582",
           "sourceLabel": "ClinicalTrials.gov",
           "extractedBy": "api",
+          "verified": false
+        },
+        "citedIn": {
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/125514s59-64,69,76-83SumR.pdf",
+          "sourceLabel": "FDA approval package",
+          "page": 1,
+          "quote": "on of specific companion diagnostic assays used in clinical trials for gastric cancer (in KEYNOTE-859 and KEYNOTE-811) and cervical cancer (in KEYNOTE-826) in Sections 14.10 and 14.12, respec",
+          "extractedBy": "regex",
           "verified": false
         }
       },
@@ -28144,7 +28158,7 @@
         "precision": "day"
       },
       "completionDate": {
-        "value": "2026-11-17",
+        "value": "2027-05-25",
         "precision": "day"
       },
       "enrollment": {
@@ -28470,6 +28484,18 @@
             }
           ],
           "detectedAt": "2026-10-29T05:36:27.832Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2026-11-17",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2027-05-25",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
         }
       ]
     },
@@ -28630,7 +28656,7 @@
         "precision": "day"
       },
       "completionDate": {
-        "value": "2026-04-14",
+        "value": "2026-06-16",
         "precision": "day"
       },
       "enrollment": {
@@ -28728,7 +28754,20 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2026-04-14",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-06-16",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "3475-676",
@@ -29227,6 +29266,14 @@
           "sourceUrl": "https://clinicaltrials.gov/study/NCT03881111",
           "sourceLabel": "ClinicalTrials.gov",
           "extractedBy": "api",
+          "verified": false
+        },
+        "citedIn": {
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/125514s59-64,69,76-83SumR.pdf",
+          "sourceLabel": "FDA approval package",
+          "page": 41,
+          "quote": "safety of KEYTRUDA, in combination with cisplatin and FU chemotherapy was investigated in KEYNOTE-590, a multicenter, double-blind, randomized (1:1), placebo-controlled trial for the first-li",
+          "extractedBy": "regex",
           "verified": false
         }
       },
@@ -32742,8 +32789,8 @@
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/125514s59-64,69,76-83SumR.pdf",
           "sourceLabel": "FDA approval package",
-          "page": 64,
-          "quote": "The safety of KEYTRUDA in combination with gemcitabine and cisplatin, was investigated in KEYNOTE-966, a multicenter, double-blind, randomized, placebo-controlled trial in patients with local",
+          "page": 153,
+          "quote": "combination with gemcitabine and cisplatin chemotherapy was investigated in KEYNOTE-966 (NCT04003636), a multicenter, randomized, double-blind, placebo- controlled trial that enrolled 1069 p",
           "extractedBy": "regex",
           "verified": false
         }
@@ -36277,6 +36324,14 @@
           "sourceLabel": "ClinicalTrials.gov",
           "extractedBy": "api",
           "verified": false
+        },
+        "citedIn": {
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/125514s59-64,69,76-83SumR.pdf",
+          "sourceLabel": "FDA approval package",
+          "page": 64,
+          "quote": "The safety of KEYTRUDA in combination with gemcitabine and cisplatin, was investigated in KEYNOTE-966, a multicenter, double-blind, randomized, placebo-controlled trial in patients with local",
+          "extractedBy": "regex",
+          "verified": false
         }
       },
       "changeLog": []
@@ -38846,14 +38901,14 @@
       },
       "arms": [
         {
-          "label": "Arm A: Perioperative EV+ Pembrolizumab and RC + PLND",
+          "label": "Arm A: Perioperative EV + Pembrolizumab and RC + PLND",
           "type": "EXPERIMENTAL",
-          "description": "Participants receive 4 cycles (each cycle length = 21 days) of EV intravenous (IV) infusion plus pembrolizumab IV infusion preoperatively, followed by RC + PLND, followed by 5 cycles of adjuvant EV IV infusion plus 13 cycles of adjuvant pembrolizumab IV infusion postoperatively. The total treatment duration is up to approximately 1 year."
+          "description": "Participants will receive 4 cycles (each cycle length = 21 days) of neoadjuvant EV IV infusion plus pembrolizumab IV infusion, followed by RC + PLND within 6 weeks after the last dose of neoadjuvant treatment for participants who remain radiographically free of distant metastases. Following RC + PLND, participants will undergo postsurgical imaging approximately 6 weeks later. Participants without radiographic evidence of recurrent or metastatic disease will receive 5 cycles of adjuvant EV IV infusion plus 13 cycles of adjuvant pembrolizumab IV infusion (each cycle length = 21 days)."
         },
         {
           "label": "Arm B: Standard of Care (SOC)-Neoadjuvant chemotherapy (gemcitabine + cisplatin) and RC + PLND",
           "type": "ACTIVE_COMPARATOR",
-          "description": "Participants receive 4 cycles (each cycle length = 21 days) of standard of care (SOC) chemotherapy (gemcitabine IV infusion plus cisplatin IV infusion) preoperatively, followed by RC + PLND. The total treatment duration is up to approximately 3 months."
+          "description": "Participants will receive 4 cycles (each cycle length = 21 days) of neoadjuvant SOC chemotherapy (gemcitabine IV infusion plus cisplatin IV infusion), followed by RC + PLND within 6 weeks after the last dose of neoadjuvant treatment for participants who remain radiographically free of distant metastases."
         }
       ],
       "primaryEndpoints": [
@@ -38864,14 +38919,63 @@
         "Overall Survival (OS)",
         "Disease Free Survival (DFS)",
         "Pathologic Downstaging (pDS) Rate",
-        "Number of Participants Who Experienced An Adverse Event (AE) (Arm A only)",
-        "Number of Participants Who Discontinued Study Treatment Due to An AE (Arm A only)",
+        "Number of Participants Who Experienced An Adverse Event (AE) (Arm A Only)",
+        "Number of Participants Who Discontinued Study Treatment Due to An AE (Arm A Only)",
         "Number of Participants Experiencing Perioperative Complications",
-        "Change from Baseline in the European Organization for Research and Treatment of Cancer (EORTC)-Quality of Life Questionnaire-Core 30 (QLQ-C30) Global Health Status/Quality of Life (Items 29 and 30) Combined Score",
-        "Change from Baseline in EORTC QLQ-C30 Physical Functioning Scale",
-        "Change From Baseline in Urinary, Bowel and Sexual Domains per Bladder Cancer Index (BCI)",
-        "Change from Baseline in EuroQoL-5 Dimensions, 5-level Questionnaire (EQ-5D-5L) Visual Analogue Score (VAS)",
-        "Change from Baseline in EORTC QLQ-C30 Role Functioning Combined Score (Items 6-7)"
+        "Change From Baseline in the European Organization for Research and Treatment of Cancer (EORTC)-Quality of Life Questionnaire-Core 30 (QLQ-C30) Global Health Status/Quality of Life (Items 29 and 30) Combined Score",
+        "Change From Baseline in EORTC QLQ-C30 Physical Functioning (Items 1-5) Scale Score",
+        "Change From Baseline in the Urinary Domain Per Bladder Cancer Index (BCI)",
+        "Change From Baseline in the Bowel Domain Per BCI",
+        "Change From Baseline in the Sexual Domain Per BCI",
+        "Change From Baseline in EuroQoL-5 Dimensions, 5-level Questionnaire (EQ-5D-5L) Visual Analogue Score (VAS)",
+        "Change From Baseline in EORTC QLQ-C30 Role Functioning Scale Score (Items 6-7)"
+      ],
+      "postedResults": [
+        {
+          "title": "Event-Free Survival (EFS)",
+          "timeFrame": "Up to approximately 53 months",
+          "paramType": "MEDIAN",
+          "unitOfMeasure": "Months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A: Perioperative Enfortumab Vedotin + Pembrolizumab and RC + PLND"
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B: SOC-Neoadjuvant Chemotherapy (Gemcitabine + Cisplatin) and RC + PLND"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "value": "NA",
+              "lowerLimit": "NA",
+              "upperLimit": "NA"
+            },
+            {
+              "groupId": "OG001",
+              "value": "48.5",
+              "lowerLimit": "43.3",
+              "upperLimit": "NA"
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "pValue": "<0.0001",
+              "method": "Log Rank",
+              "paramType": "Cox Proportional Hazard",
+              "paramValue": "0.53",
+              "ciPct": "95",
+              "ciLower": "0.41",
+              "ciUpper": "0.70"
+            }
+          ]
+        }
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -38905,6 +39009,12 @@
         "design": {
           "sourceUrl": "https://clinicaltrials.gov/study/NCT04700124",
           "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "postedResults": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT04700124?tab=results",
+          "sourceLabel": "ClinicalTrials.gov — posted results",
           "extractedBy": "api",
           "verified": false
         },
@@ -38947,6 +39057,119 @@
             }
           ],
           "detectedAt": "2026-10-29T05:36:27.832Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Arm A: Perioperative EV+ Pembrolizumab and RC + PLND",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive 4 cycles (each cycle length = 21 days) of EV intravenous (IV) infusion plus pembrolizumab IV infusion preoperatively, followed by RC + PLND, followed by 5 cycles of adjuvant EV IV infusion plus 13 cycles of adjuvant pembrolizumab IV infusion postoperatively. The total treatment duration is up to approximately 1 year."
+            },
+            {
+              "label": "Arm B: Standard of Care (SOC)-Neoadjuvant chemotherapy (gemcitabine + cisplatin) and RC + PLND",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants receive 4 cycles (each cycle length = 21 days) of standard of care (SOC) chemotherapy (gemcitabine IV infusion plus cisplatin IV infusion) preoperatively, followed by RC + PLND. The total treatment duration is up to approximately 3 months."
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Arm A: Perioperative EV + Pembrolizumab and RC + PLND",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive 4 cycles (each cycle length = 21 days) of neoadjuvant EV IV infusion plus pembrolizumab IV infusion, followed by RC + PLND within 6 weeks after the last dose of neoadjuvant treatment for participants who remain radiographically free of distant metastases. Following RC + PLND, participants will undergo postsurgical imaging approximately 6 weeks later. Participants without radiographic evidence of recurrent or metastatic disease will receive 5 cycles of adjuvant EV IV infusion plus 13 cycles of adjuvant pembrolizumab IV infusion (each cycle length = 21 days)."
+            },
+            {
+              "label": "Arm B: Standard of Care (SOC)-Neoadjuvant chemotherapy (gemcitabine + cisplatin) and RC + PLND",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants will receive 4 cycles (each cycle length = 21 days) of neoadjuvant SOC chemotherapy (gemcitabine IV infusion plus cisplatin IV infusion), followed by RC + PLND within 6 weeks after the last dose of neoadjuvant treatment for participants who remain radiographically free of distant metastases."
+            }
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Pathologic Complete Response (pCR) Rate",
+            "Overall Survival (OS)",
+            "Disease Free Survival (DFS)",
+            "Pathologic Downstaging (pDS) Rate",
+            "Number of Participants Who Experienced An Adverse Event (AE) (Arm A only)",
+            "Number of Participants Who Discontinued Study Treatment Due to An AE (Arm A only)",
+            "Number of Participants Experiencing Perioperative Complications",
+            "Change from Baseline in the European Organization for Research and Treatment of Cancer (EORTC)-Quality of Life Questionnaire-Core 30 (QLQ-C30) Global Health Status/Quality of Life (Items 29 and 30) Combined Score",
+            "Change from Baseline in EORTC QLQ-C30 Physical Functioning Scale",
+            "Change From Baseline in Urinary, Bowel and Sexual Domains per Bladder Cancer Index (BCI)",
+            "Change from Baseline in EuroQoL-5 Dimensions, 5-level Questionnaire (EQ-5D-5L) Visual Analogue Score (VAS)",
+            "Change from Baseline in EORTC QLQ-C30 Role Functioning Combined Score (Items 6-7)"
+          ],
+          "newValue": [
+            "Pathologic Complete Response (pCR) Rate",
+            "Overall Survival (OS)",
+            "Disease Free Survival (DFS)",
+            "Pathologic Downstaging (pDS) Rate",
+            "Number of Participants Who Experienced An Adverse Event (AE) (Arm A Only)",
+            "Number of Participants Who Discontinued Study Treatment Due to An AE (Arm A Only)",
+            "Number of Participants Experiencing Perioperative Complications",
+            "Change From Baseline in the European Organization for Research and Treatment of Cancer (EORTC)-Quality of Life Questionnaire-Core 30 (QLQ-C30) Global Health Status/Quality of Life (Items 29 and 30) Combined Score",
+            "Change From Baseline in EORTC QLQ-C30 Physical Functioning (Items 1-5) Scale Score",
+            "Change From Baseline in the Urinary Domain Per Bladder Cancer Index (BCI)",
+            "Change From Baseline in the Bowel Domain Per BCI",
+            "Change From Baseline in the Sexual Domain Per BCI",
+            "Change From Baseline in EuroQoL-5 Dimensions, 5-level Questionnaire (EQ-5D-5L) Visual Analogue Score (VAS)",
+            "Change From Baseline in EORTC QLQ-C30 Role Functioning Scale Score (Items 6-7)"
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "postedResults",
+          "newValue": [
+            {
+              "title": "Event-Free Survival (EFS)",
+              "timeFrame": "Up to approximately 53 months",
+              "paramType": "MEDIAN",
+              "unitOfMeasure": "Months",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Arm A: Perioperative Enfortumab Vedotin + Pembrolizumab and RC + PLND"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Arm B: SOC-Neoadjuvant Chemotherapy (Gemcitabine + Cisplatin) and RC + PLND"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "NA",
+                  "lowerLimit": "NA",
+                  "upperLimit": "NA"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "48.5",
+                  "lowerLimit": "43.3",
+                  "upperLimit": "NA"
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "pValue": "<0.0001",
+                  "method": "Log Rank",
+                  "paramType": "Cox Proportional Hazard",
+                  "paramValue": "0.53",
+                  "ciPct": "95",
+                  "ciLower": "0.41",
+                  "ciUpper": "0.70"
+                }
+              ]
+            }
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
         }
       ]
     },
@@ -39005,26 +39228,36 @@
       },
       "arms": [
         {
-          "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib",
+          "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib (Programmed cell-death 1 [PD-1] Naive)",
           "type": "EXPERIMENTAL",
-          "description": "Participants will receive pembrolizumab/quavonlimab (coformulation of pembrolizumab and quavonlimab) intravenously (IV) plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+          "description": "PD-1 naive participants will receive pembrolizumab/quavonlimab (coformulation of pembrolizumab and quavonlimab) intravenously (IV) plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
         },
         {
-          "label": "Pembrolizumab + Lenvatinib",
+          "label": "Pembrolizumab + Lenvatinib (PD-1 Naive)",
           "type": "EXPERIMENTAL",
-          "description": "Participants will receive pembrolizumab IV plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+          "description": "PD-1 naive participants will receive pembrolizumab IV plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+        },
+        {
+          "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib (PD-1 Exposed)",
+          "type": "EXPERIMENTAL",
+          "description": "PD-1 exposed participants will receive pembrolizumab/quavonlimab (coformulation of pembrolizumab and quavonlimab) intravenously (IV) plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+        },
+        {
+          "label": "Pembrolizumab + Lenvatinib (PD-1 Exposed)",
+          "type": "EXPERIMENTAL",
+          "description": "PD-1 exposed participants will receive pembrolizumab IV plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
         }
       ],
       "primaryEndpoints": [
-        "Percentage of participants who experience an adverse event (AE)",
-        "Percentage of participants who discontinue study treatment due to an AE",
-        "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors 1.1 (RECIST 1.1)"
+        "Percentage of Participants Who Experience an Adverse Event (AE)",
+        "Percentage of Participants Who Discontinue Study Treatment Due to an AE",
+        "Objective Response Rate (ORR) Per Response Evaluation Criteria in Solid Tumors 1.1 (RECIST 1.1)"
       ],
       "secondaryEndpoints": [
-        "Duration of Response (DOR) per RECIST 1.1",
-        "Brain metastasis response rate (BMRR) per Response Assessment in Neuro- Oncology Brain Metastases (RANO-BM)",
-        "Brain metastasis duration of response (BM-DOR) per RANO-BM",
-        "Progression-free survival (PFS) per RECIST 1.1"
+        "Duration of Response (DOR) Per RECIST 1.1",
+        "Brain Metastasis Response Rate (BMRR) Per Response Assessment in Neuro- Oncology Brain Metastases (RANO-BM)",
+        "Brain Metastasis Duration of Response (BM-DOR) Per RANO-BM",
+        "Progression-free Survival (PFS) Per RECIST 1.1"
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -39062,7 +39295,76 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive pembrolizumab/quavonlimab (coformulation of pembrolizumab and quavonlimab) intravenously (IV) plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+            },
+            {
+              "label": "Pembrolizumab + Lenvatinib",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive pembrolizumab IV plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib (Programmed cell-death 1 [PD-1] Naive)",
+              "type": "EXPERIMENTAL",
+              "description": "PD-1 naive participants will receive pembrolizumab/quavonlimab (coformulation of pembrolizumab and quavonlimab) intravenously (IV) plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+            },
+            {
+              "label": "Pembrolizumab + Lenvatinib (PD-1 Naive)",
+              "type": "EXPERIMENTAL",
+              "description": "PD-1 naive participants will receive pembrolizumab IV plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+            },
+            {
+              "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib (PD-1 Exposed)",
+              "type": "EXPERIMENTAL",
+              "description": "PD-1 exposed participants will receive pembrolizumab/quavonlimab (coformulation of pembrolizumab and quavonlimab) intravenously (IV) plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+            },
+            {
+              "label": "Pembrolizumab + Lenvatinib (PD-1 Exposed)",
+              "type": "EXPERIMENTAL",
+              "description": "PD-1 exposed participants will receive pembrolizumab IV plus lenvatinib orally at specified doses on specified days for a total treatment duration of up to approximately 2 years."
+            }
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Percentage of participants who experience an adverse event (AE)",
+            "Percentage of participants who discontinue study treatment due to an AE",
+            "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors 1.1 (RECIST 1.1)"
+          ],
+          "newValue": [
+            "Percentage of Participants Who Experience an Adverse Event (AE)",
+            "Percentage of Participants Who Discontinue Study Treatment Due to an AE",
+            "Objective Response Rate (ORR) Per Response Evaluation Criteria in Solid Tumors 1.1 (RECIST 1.1)"
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Duration of Response (DOR) per RECIST 1.1",
+            "Brain metastasis response rate (BMRR) per Response Assessment in Neuro- Oncology Brain Metastases (RANO-BM)",
+            "Brain metastasis duration of response (BM-DOR) per RANO-BM",
+            "Progression-free survival (PFS) per RECIST 1.1"
+          ],
+          "newValue": [
+            "Duration of Response (DOR) Per RECIST 1.1",
+            "Brain Metastasis Response Rate (BMRR) Per Response Assessment in Neuro- Oncology Brain Metastases (RANO-BM)",
+            "Brain Metastasis Duration of Response (BM-DOR) Per RANO-BM",
+            "Progression-free Survival (PFS) Per RECIST 1.1"
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "3475-991-china-extension",
@@ -41338,11 +41640,11 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2030-02-25",
+        "value": "2029-07-31",
         "precision": "day"
       },
       "completionDate": {
-        "value": "2030-02-25",
+        "value": "2029-08-30",
         "precision": "day"
       },
       "enrollment": {
@@ -41445,7 +41747,32 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2030-02-25",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2029-07-31",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2030-02-25",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2029-08-30",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "3475-c93",
@@ -41729,7 +42056,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2026-10-28",
+        "value": "2025-08-23",
         "precision": "day"
       },
       "completionDate": {
@@ -41737,8 +42064,8 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 1800,
-        "type": "ESTIMATED"
+        "count": 1841,
+        "type": "ACTUAL"
       },
       "design": {
         "allocation": "RANDOMIZED",
@@ -41884,6 +42211,30 @@
             }
           ],
           "detectedAt": "2026-10-29T05:36:27.832Z"
+        },
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2026-10-28",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2025-08-23",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 1800,
+            "type": "ESTIMATED"
+          },
+          "newValue": {
+            "count": 1841,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
         }
       ]
     },
@@ -45160,7 +45511,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2028-03-31",
+        "value": "2026-07-16",
         "precision": "day"
       },
       "completionDate": {
@@ -45168,8 +45519,8 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 19,
-        "type": "ESTIMATED"
+        "count": 20,
+        "type": "ACTUAL"
       },
       "design": {
         "allocation": "NA",
@@ -45236,7 +45587,32 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2028-03-31",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-07-16",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 19,
+            "type": "ESTIMATED"
+          },
+          "newValue": {
+            "count": 20,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "trofuse-008",
@@ -46099,7 +46475,7 @@
       "briefTitle": "A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice in Participants With HR+/HER2- Unresectable Locally Advanced or Metastatic Breast Cancer (MK-2870-010)",
       "phase": "PHASE3",
       "roles": [],
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "sponsor": "Merck Sharp & Dohme LLC",
       "studyType": "INTERVENTIONAL",
       "conditions": [
@@ -46124,11 +46500,11 @@
         "precision": "day"
       },
       "completionDate": {
-        "value": "2031-04-12",
+        "value": "2032-06-11",
         "precision": "day"
       },
       "enrollment": {
-        "count": 1200,
+        "count": 1320,
         "type": "ESTIMATED"
       },
       "design": {
@@ -46161,24 +46537,34 @@
         }
       ],
       "primaryEndpoints": [
-        "Progression-Free Survival (PFS) ( sacituzumab tirumotecan versus treatment of physician's choice [TPC]; pembrolizumab + sacituzumab tirumotecan versus TPC)",
-        "PFS (Sacituzumab tirumotecan + pembrolizumab versus TPC)"
+        "Progression-Free Survival (PFS) (sacituzumab tirumotecan versus treatment of physician's choice [TPC]) in all Participants",
+        "PFS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in all Participants",
+        "PFS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in Participants with PD-L1 at CPS ≥1 tumors"
       ],
       "secondaryEndpoints": [
-        "Overall Survival (OS)",
-        "Progression-Free Survival (PFS) (pembrolizumab + sacituzumab tirumotecan + versus sacituzumab tirumotecan)",
-        "Objective Response Rate (ORR)",
-        "Duration of Response (DOR)",
-        "Change from baseline in global health status/quality of life scores, on the European Organization for the Research and Treatment of Cancer Quality of Life Questionnaire Core 30 (EORTC QLQ-C30)",
-        "Change from baseline in physical functioning score, on the EORTC QLQ-C30",
-        "Change from baseline in emotional functioning score, on the EORTC QLQ-C30",
-        "Change from baseline in fatigue score, on the EORTC QLQ-C30",
-        "Change from baseline in diarrhea score, on the EORTC QLQ-C30",
-        "Time to first Deterioration (TTD) in global health status/quality of life scores, on the EORTC QLQ-C30",
-        "TTD in physical functioning score, on the EORTC QLQ-C30",
-        "TTD in emotional functioning score, on the EORTC QLQ-C30",
-        "TTD in fatigue score, on the EORTC QLQ-C30",
-        "TTD in diarrhea score, on the EORTC QLQ-C30",
+        "Overall Survival (OS) (Sacituzumab tirumotecan versus TPC) in all Participants",
+        "OS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in all Participants",
+        "OS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in Participants with PD-L1 at CPS ≥1 tumors",
+        "Progression-Free Survival (PFS) (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in all Participants",
+        "PFS (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in Participants with PD-L1 at CPS ≥1 tumors",
+        "OS (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in Participants with PD-L1 at CPS ≥1 tumors",
+        "OS (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in all Participants",
+        "Objective Response Rate (ORR) (Sacituzumab tirumotecan versus TPC) in all Participants",
+        "ORR (Sacituzumab tirumotecan + pembrolizumab versus TPC) in all Participants",
+        "ORR (Sacituzumab tirumotecan + pembrolizumab versus TPC) in Participants with PD-L1 at CPS ≥1 tumors",
+        "Duration of Response (DOR) (Sacituzumab tirumotecan and TPC) in all Participants",
+        "DOR (Sacituzumab tirumotecan + pembrolizumab and TPC) in all Participants",
+        "DOR (Sacituzumab tirumotecan + pembrolizumab and TPC) in Participants with PD-L1 at CPS ≥1 tumors",
+        "Change from baseline in global health status/quality of life scores, on the European Organization for the Research and Treatment of Cancer Quality of Life Questionnaire Core 30 (EORTC QLQ-C30) in all Participants",
+        "Change from baseline in physical functioning score, on the EORTC QLQ-C30 in all Participants",
+        "Change from baseline in emotional functioning score, on the EORTC QLQ-C30 in all Participants",
+        "Change from baseline in fatigue score, on the EORTC QLQ-C30 in all Participants",
+        "Change from baseline in diarrhea score, on the EORTC QLQ-C30 in all Participants",
+        "Time to first Deterioration (TTD) in global health status/quality of life scores, on the EORTC QLQ-C30 in all Participants",
+        "TTD in physical functioning score, on the EORTC QLQ-C30 in all Participants",
+        "TTD in emotional functioning score, on the EORTC QLQ-C30 in all Participants",
+        "TTD in fatigue score, on the EORTC QLQ-C30 in all Participants",
+        "TTD in diarrhea score, on the EORTC QLQ-C30 in all Participants",
         "Number of participants who experience one or more adverse events (AEs)",
         "Number of participants who discontinue study treatment due to an AE"
       ],
@@ -46218,7 +46604,100 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "RECRUITING",
+          "newValue": "ACTIVE_NOT_RECRUITING",
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2031-04-12",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2032-06-11",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 1200,
+            "type": "ESTIMATED"
+          },
+          "newValue": {
+            "count": 1320,
+            "type": "ESTIMATED"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Progression-Free Survival (PFS) ( sacituzumab tirumotecan versus treatment of physician's choice [TPC]; pembrolizumab + sacituzumab tirumotecan versus TPC)",
+            "PFS (Sacituzumab tirumotecan + pembrolizumab versus TPC)"
+          ],
+          "newValue": [
+            "Progression-Free Survival (PFS) (sacituzumab tirumotecan versus treatment of physician's choice [TPC]) in all Participants",
+            "PFS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in all Participants",
+            "PFS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in Participants with PD-L1 at CPS ≥1 tumors"
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Overall Survival (OS)",
+            "Progression-Free Survival (PFS) (pembrolizumab + sacituzumab tirumotecan + versus sacituzumab tirumotecan)",
+            "Objective Response Rate (ORR)",
+            "Duration of Response (DOR)",
+            "Change from baseline in global health status/quality of life scores, on the European Organization for the Research and Treatment of Cancer Quality of Life Questionnaire Core 30 (EORTC QLQ-C30)",
+            "Change from baseline in physical functioning score, on the EORTC QLQ-C30",
+            "Change from baseline in emotional functioning score, on the EORTC QLQ-C30",
+            "Change from baseline in fatigue score, on the EORTC QLQ-C30",
+            "Change from baseline in diarrhea score, on the EORTC QLQ-C30",
+            "Time to first Deterioration (TTD) in global health status/quality of life scores, on the EORTC QLQ-C30",
+            "TTD in physical functioning score, on the EORTC QLQ-C30",
+            "TTD in emotional functioning score, on the EORTC QLQ-C30",
+            "TTD in fatigue score, on the EORTC QLQ-C30",
+            "TTD in diarrhea score, on the EORTC QLQ-C30",
+            "Number of participants who experience one or more adverse events (AEs)",
+            "Number of participants who discontinue study treatment due to an AE"
+          ],
+          "newValue": [
+            "Overall Survival (OS) (Sacituzumab tirumotecan versus TPC) in all Participants",
+            "OS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in all Participants",
+            "OS (Sacituzumab tirumotecan + pembrolizumab versus TPC) in Participants with PD-L1 at CPS ≥1 tumors",
+            "Progression-Free Survival (PFS) (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in all Participants",
+            "PFS (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in Participants with PD-L1 at CPS ≥1 tumors",
+            "OS (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in Participants with PD-L1 at CPS ≥1 tumors",
+            "OS (pembrolizumab + sacituzumab tirumotecan versus sacituzumab tirumotecan) in all Participants",
+            "Objective Response Rate (ORR) (Sacituzumab tirumotecan versus TPC) in all Participants",
+            "ORR (Sacituzumab tirumotecan + pembrolizumab versus TPC) in all Participants",
+            "ORR (Sacituzumab tirumotecan + pembrolizumab versus TPC) in Participants with PD-L1 at CPS ≥1 tumors",
+            "Duration of Response (DOR) (Sacituzumab tirumotecan and TPC) in all Participants",
+            "DOR (Sacituzumab tirumotecan + pembrolizumab and TPC) in all Participants",
+            "DOR (Sacituzumab tirumotecan + pembrolizumab and TPC) in Participants with PD-L1 at CPS ≥1 tumors",
+            "Change from baseline in global health status/quality of life scores, on the European Organization for the Research and Treatment of Cancer Quality of Life Questionnaire Core 30 (EORTC QLQ-C30) in all Participants",
+            "Change from baseline in physical functioning score, on the EORTC QLQ-C30 in all Participants",
+            "Change from baseline in emotional functioning score, on the EORTC QLQ-C30 in all Participants",
+            "Change from baseline in fatigue score, on the EORTC QLQ-C30 in all Participants",
+            "Change from baseline in diarrhea score, on the EORTC QLQ-C30 in all Participants",
+            "Time to first Deterioration (TTD) in global health status/quality of life scores, on the EORTC QLQ-C30 in all Participants",
+            "TTD in physical functioning score, on the EORTC QLQ-C30 in all Participants",
+            "TTD in emotional functioning score, on the EORTC QLQ-C30 in all Participants",
+            "TTD in fatigue score, on the EORTC QLQ-C30 in all Participants",
+            "TTD in diarrhea score, on the EORTC QLQ-C30 in all Participants",
+            "Number of participants who experience one or more adverse events (AEs)",
+            "Number of participants who discontinue study treatment due to an AE"
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "interpath-007",
@@ -47098,11 +47577,11 @@
         "precision": "day"
       },
       "completionDate": {
-        "value": "2030-08-08",
+        "value": "2031-04-23",
         "precision": "day"
       },
       "enrollment": {
-        "count": 210,
+        "count": 220,
         "type": "ESTIMATED"
       },
       "design": {
@@ -47121,17 +47600,22 @@
         {
           "label": "Ramucirumab + Paclitaxel",
           "type": "ACTIVE_COMPARATOR",
-          "description": "Participants receive ramucirumab at 8mg/kg via intravenous (IV) infusion on days 1 and 15 of each 4-week cycle for up to \\~60 weeks plus paclitaxel at 80 mg/M\\^2 via IV infusion on Days 1, 8, and 15 of each 4-week cycle (3 weeks on and 1 week off) until discontinuation."
+          "description": "Participants receive ramucirumab at 8mg/kg via intravenous (IV) infusion on Days 1 and 15 of each 4-week cycle for up to approximately 60 weeks plus paclitaxel at 80 mg/m\\^2 via IV infusion on Days 1, 8, and 15 of each 4-week cycle (3 weeks on and 1 week off) until discontinuation."
         },
         {
-          "label": "Sacituzumab Tirumotecan + Paclitaxel",
+          "label": "Sacituzumab Tirumotecan + Paclitaxel Dose Schedule 1",
           "type": "EXPERIMENTAL",
-          "description": "Following a 28-day run-in with sacituzumab tirumotecan at 3 mg/kg and 4 mg/kg IV infusion on Days 1 and 15 of a 6-week cycle plus paclitaxel at 80 mg/M\\^2 IV infusion on days 1, 8 and 15 of a 4-week cycle, participants receive paclitaxel at 80 mg/M\\^2 IV infusion on days 1, 8, 15 of each 4-week cycle (3 weeks on and 1 week off) plus sacituzumab tirumotecan at selected dose IV infusion on days 1, 15, 29 of every 6-week cycle until discontinuation."
+          "description": "Following a 28-day run-in with sacituzumab tirumotecan at 3 mg/kg and 4 mg/kg IV infusion on Days 1 and 15 of a 6-week cycle plus paclitaxel at 80 mg/m\\^2 IV infusion on Days 1, 8 and 15 of a 4-week cycle, participants receive paclitaxel at 80 mg/m\\^2 IV infusion on Days 1, 8, 15 of each 4-week cycle (3 weeks on and 1 week off) plus sacituzumab tirumotecan at selected dose IV infusion on Days 1, 15, 29 of every 6-week cycle until discontinuation."
+        },
+        {
+          "label": "Sacituzumab Tirumotecan + Paclitaxel Dose Schedule 2",
+          "type": "EXPERIMENTAL",
+          "description": "Participants receive sacituzumab tirumotecan at 3 mg/kg IV infusion on Days 1 and 8 of each 3-week cycle plus paclitaxel at 80 mg/m\\^2 IV infusion on Days 1 and 8 of each 3-week cycle until discontinuation."
         },
         {
           "label": "HER3-DXd + Ramucirumab",
           "type": "EXPERIMENTAL",
-          "description": "Participants receive HER3-DXd via IV infusion on days 1 and 22 of each 6-week cycle plus ramucirumab at 8mg/kg via IV infusion on days 1 and 15 and 29 of each 6-week cycle until discontinuation."
+          "description": "Participants receive HER3-DXd via IV infusion on Days 1 and 22 of each 6-week cycle plus ramucirumab at 8mg/kg via IV infusion on Days 1 and 15 and 29 of each 6-week cycle until discontinuation."
         }
       ],
       "primaryEndpoints": [
@@ -47185,7 +47669,75 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2030-08-08",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2031-04-23",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 210,
+            "type": "ESTIMATED"
+          },
+          "newValue": {
+            "count": 220,
+            "type": "ESTIMATED"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Ramucirumab + Paclitaxel",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants receive ramucirumab at 8mg/kg via intravenous (IV) infusion on days 1 and 15 of each 4-week cycle for up to \\~60 weeks plus paclitaxel at 80 mg/M\\^2 via IV infusion on Days 1, 8, and 15 of each 4-week cycle (3 weeks on and 1 week off) until discontinuation."
+            },
+            {
+              "label": "Sacituzumab Tirumotecan + Paclitaxel",
+              "type": "EXPERIMENTAL",
+              "description": "Following a 28-day run-in with sacituzumab tirumotecan at 3 mg/kg and 4 mg/kg IV infusion on Days 1 and 15 of a 6-week cycle plus paclitaxel at 80 mg/M\\^2 IV infusion on days 1, 8 and 15 of a 4-week cycle, participants receive paclitaxel at 80 mg/M\\^2 IV infusion on days 1, 8, 15 of each 4-week cycle (3 weeks on and 1 week off) plus sacituzumab tirumotecan at selected dose IV infusion on days 1, 15, 29 of every 6-week cycle until discontinuation."
+            },
+            {
+              "label": "HER3-DXd + Ramucirumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive HER3-DXd via IV infusion on days 1 and 22 of each 6-week cycle plus ramucirumab at 8mg/kg via IV infusion on days 1 and 15 and 29 of each 6-week cycle until discontinuation."
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Ramucirumab + Paclitaxel",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants receive ramucirumab at 8mg/kg via intravenous (IV) infusion on Days 1 and 15 of each 4-week cycle for up to approximately 60 weeks plus paclitaxel at 80 mg/m\\^2 via IV infusion on Days 1, 8, and 15 of each 4-week cycle (3 weeks on and 1 week off) until discontinuation."
+            },
+            {
+              "label": "Sacituzumab Tirumotecan + Paclitaxel Dose Schedule 1",
+              "type": "EXPERIMENTAL",
+              "description": "Following a 28-day run-in with sacituzumab tirumotecan at 3 mg/kg and 4 mg/kg IV infusion on Days 1 and 15 of a 6-week cycle plus paclitaxel at 80 mg/m\\^2 IV infusion on Days 1, 8 and 15 of a 4-week cycle, participants receive paclitaxel at 80 mg/m\\^2 IV infusion on Days 1, 8, 15 of each 4-week cycle (3 weeks on and 1 week off) plus sacituzumab tirumotecan at selected dose IV infusion on Days 1, 15, 29 of every 6-week cycle until discontinuation."
+            },
+            {
+              "label": "Sacituzumab Tirumotecan + Paclitaxel Dose Schedule 2",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive sacituzumab tirumotecan at 3 mg/kg IV infusion on Days 1 and 8 of each 3-week cycle plus paclitaxel at 80 mg/m\\^2 IV infusion on Days 1 and 8 of each 3-week cycle until discontinuation."
+            },
+            {
+              "label": "HER3-DXd + Ramucirumab",
+              "type": "EXPERIMENTAL",
+              "description": "Participants receive HER3-DXd via IV infusion on Days 1 and 22 of each 6-week cycle plus ramucirumab at 8mg/kg via IV infusion on Days 1 and 15 and 29 of each 6-week cycle until discontinuation."
+            }
+          ],
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "3475-06c",
@@ -50436,7 +50988,7 @@
       "briefTitle": "KEYMAKER-U04 Substudy 04D: A Clinical Study of New Treatments Given With Enfortumab Vedotin and Pembrolizumab in People With Urothelial Cancer (MK-3475-04D/KEYMAKER-U04)",
       "phase": "PHASE1_2",
       "roles": [],
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "sponsor": "Merck Sharp & Dohme LLC",
       "studyType": "INTERVENTIONAL",
       "conditions": [
@@ -50540,7 +51092,14 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "RECRUITING",
+          "newValue": "ACTIVE_NOT_RECRUITING",
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "kandlelit-013",
@@ -51427,7 +51986,7 @@
       "briefTitle": "A Trial of Pembrolizumab With Chemotherapy or Chemoradiotherapy in Participants From India With Different Types of Cancer (MK-3475-G44/KEYNOTE-G44)",
       "phase": "PHASE4",
       "roles": [],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "sponsor": "Merck Sharp & Dohme LLC",
       "studyType": "INTERVENTIONAL",
       "conditions": [
@@ -51452,7 +52011,7 @@
         }
       ],
       "startDate": {
-        "value": "2026-11-06",
+        "value": "2026-12-04",
         "precision": "day"
       },
       "primaryCompletionDate": {
@@ -51537,7 +52096,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "NOT_YET_RECRUITING",
+          "newValue": "RECRUITING",
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2026-11-06",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-12-04",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:30:13.804Z"
+        }
+      ]
     },
     {
       "id": "3475-030",
@@ -55663,5 +56241,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:16:25.288Z"
+  "lastIngestedAt": "2026-12-13T14:30:13.804Z"
 }
