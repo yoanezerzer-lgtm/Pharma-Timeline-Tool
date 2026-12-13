@@ -132,9 +132,9 @@
       "reviewOffice": {
         "name": "Office of Specialty Medicine",
         "provenance": {
-          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761530Orig1s000ltr.pdf",
-          "sourceLabel": "Approval letter (ORIG-1), signature",
-          "quote": "Office of Specialty Medicine Office of New Drugs Center for Drug Evaluation and Research",
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761530Orig1s002ltr.pdf",
+          "sourceLabel": "Approval letter (SUPPL-2), signature",
+          "quote": "Division of Ophthalmology Office of Specialty Medicine Office of New Drugs Center for Drug Evaluation and Research",
           "extractedBy": "regex",
           "verified": false
         }
@@ -863,7 +863,7 @@
       "briefTitle": "An Open-Label Trial of Veligrotug in Participants With Thyroid Eye Disease Who Previously Responded to Teprotumumab",
       "phase": "PHASE4",
       "roles": [],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "sponsor": "Viridian Therapeutics, Inc.",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -877,8 +877,8 @@
         }
       ],
       "startDate": {
-        "value": "2026-09-01",
-        "precision": "month"
+        "value": "2026-10-19",
+        "precision": "day"
       },
       "primaryCompletionDate": {
         "value": "2027-04-01",
@@ -952,7 +952,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "NOT_YET_RECRUITING",
+          "newValue": "RECRUITING",
+          "detectedAt": "2026-12-13T14:32:09.151Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2026-09-01",
+            "precision": "month"
+          },
+          "newValue": {
+            "value": "2026-10-19",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-13T14:32:09.151Z"
+        }
+      ]
     }
   ],
   "milestones": [
@@ -968,6 +987,25 @@
       "shortLabel": "FDA approval",
       "description": "Type 1 - New Molecular Entity",
       "submissionNumber": "ORIG-1",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22BLA761530%22&limit=1",
+        "sourceLabel": "openFDA Drugs@FDA",
+        "extractedBy": "api",
+        "verified": false
+      }
+    },
+    {
+      "id": "fda-suppl-2",
+      "type": "FDA_SUPPLEMENT",
+      "region": "US",
+      "date": {
+        "value": "2026-12-08",
+        "precision": "day"
+      },
+      "label": "Supplement approved — labeling",
+      "shortLabel": "+Labeling",
+      "description": "Labeling",
+      "submissionNumber": "SUPPL-2",
       "provenance": {
         "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22BLA761530%22&limit=1",
         "sourceLabel": "openFDA Drugs@FDA",
@@ -994,7 +1032,13 @@
       "label": "Label (ORIG-1)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761530Orig1s000lbl.pdf",
       "type": "fda_label"
+    },
+    {
+      "id": "doc-2",
+      "label": "Letter (SUPPL-2)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761530Orig1s002ltr.pdf",
+      "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-09T20:11:40.798Z"
+  "lastIngestedAt": "2026-12-13T14:32:09.151Z"
 }
