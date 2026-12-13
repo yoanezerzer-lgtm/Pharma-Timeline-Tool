@@ -161,7 +161,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "SUBCUTANEOUS"
+      ]
     }
   },
   "trials": [
@@ -196,7 +199,7 @@
         }
       ],
       "status": "COMPLETED",
-      "sponsor": "Cyprium Therapeutics, Inc.",
+      "sponsor": "Sentynl Therapeutics, Inc.",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
       "conditions": [
@@ -231,11 +234,11 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 93,
+        "count": 113,
         "type": "ACTUAL"
       },
       "design": {
-        "allocation": "NA",
+        "allocation": "NON_RANDOMIZED",
         "masking": "NONE",
         "model": "SINGLE_GROUP",
         "primaryPurpose": "TREATMENT"
@@ -246,12 +249,50 @@
         "healthyVolunteers": false,
         "keyCriteria": []
       },
-      "arms": [],
-      "primaryEndpoints": [
-        "To assess neurological improvement in patients with OHS or unexplained copper deficiency treated with subcutaneous CuHis injections."
+      "arms": [
+        {
+          "label": "Treatment Arm",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "copper histidinate"
+        },
+        {
+          "label": "Control Arm",
+          "type": "NO_INTERVENTION",
+          "description": "untreated historical control"
+        }
       ],
-      "secondaryEndpoints": [
-        "To assess survival in classic Menkes disease subjects treated with subcutaneous CuHis injections in comparison with classic Menkes patients who did not receive any type of copper treatment."
+      "primaryEndpoints": [
+        "Number of Participants With Menkes Disease Who Died"
+      ],
+      "secondaryEndpoints": [],
+      "postedResults": [
+        {
+          "title": "Number of Participants With Menkes Disease Who Died",
+          "timeFrame": "Through study completion (up to 3 years)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment Arm"
+            },
+            {
+              "id": "OG001",
+              "title": "Control Arm"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "value": "21"
+            },
+            {
+              "groupId": "OG001",
+              "value": "14"
+            }
+          ],
+          "analyses": []
+        }
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -288,6 +329,12 @@
           "extractedBy": "api",
           "verified": false
         },
+        "postedResults": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT00811785?tab=results",
+          "sourceLabel": "ClinicalTrials.gov — posted results",
+          "extractedBy": "api",
+          "verified": false
+        },
         "citedIn": {
           "sourceUrl": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/211241s000lbl.pdf",
           "sourceLabel": "FDA approval package",
@@ -297,7 +344,110 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "sponsor",
+          "previousValue": "Cyprium Therapeutics, Inc.",
+          "newValue": "Sentynl Therapeutics, Inc.",
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 93,
+            "type": "ACTUAL"
+          },
+          "newValue": {
+            "count": 113,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        },
+        {
+          "field": "design",
+          "previousValue": {
+            "allocation": "NA",
+            "masking": "NONE",
+            "model": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT"
+          },
+          "newValue": {
+            "allocation": "NON_RANDOMIZED",
+            "masking": "NONE",
+            "model": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT"
+          },
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [],
+          "newValue": [
+            {
+              "label": "Treatment Arm",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "copper histidinate"
+            },
+            {
+              "label": "Control Arm",
+              "type": "NO_INTERVENTION",
+              "description": "untreated historical control"
+            }
+          ],
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "To assess neurological improvement in patients with OHS or unexplained copper deficiency treated with subcutaneous CuHis injections."
+          ],
+          "newValue": [
+            "Number of Participants With Menkes Disease Who Died"
+          ],
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "To assess survival in classic Menkes disease subjects treated with subcutaneous CuHis injections in comparison with classic Menkes patients who did not receive any type of copper treatment."
+          ],
+          "newValue": [],
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        },
+        {
+          "field": "postedResults",
+          "newValue": [
+            {
+              "title": "Number of Participants With Menkes Disease Who Died",
+              "timeFrame": "Through study completion (up to 3 years)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Treatment Arm"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Control Arm"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "14"
+                }
+              ],
+              "analyses": []
+            }
+          ],
+          "detectedAt": "2026-12-13T14:27:10.867Z"
+        }
+      ]
     },
     {
       "id": "cyp-002",
@@ -502,5 +652,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-15T07:52:14.907Z"
+  "lastIngestedAt": "2026-12-13T14:27:10.867Z"
 }
