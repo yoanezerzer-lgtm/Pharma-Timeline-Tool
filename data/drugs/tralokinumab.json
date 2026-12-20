@@ -190,7 +190,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "INJECTION"
+      ]
     }
   },
   "trials": [
@@ -2239,25 +2242,27 @@
       },
       "arms": [
         {
-          "label": "Cohort 1 (6 to <12 years) - tralokinumab dose regimen A",
+          "label": "Tralokinumab - low dose regimen",
           "type": "EXPERIMENTAL"
         },
         {
-          "label": "Cohort 1 (6 to <12 years) - tralokinumab dose regimen B",
+          "label": "Tralokinumab - high dose regimen",
           "type": "EXPERIMENTAL"
         }
       ],
       "primaryEndpoints": [
-        "Ctrough (trough concentration)",
-        "Cmax (maximum serum concentration)",
-        "AUC (area under the curve)",
-        "Tmax (time to maximum serum concentration)"
+        "Ctrough (Trough Concentration)",
+        "Cmax (Maximum Serum Concentration)",
+        "AUC (Area Under the Curve)",
+        "Tmax (Time to Maximum Serum Concentration)"
       ],
       "secondaryEndpoints": [
-        "Number of treatment-emergent adverse events in the initial treatment period",
-        "Anti-drug antibodies (status) in the initial treatment period",
-        "Number of treatment-emergent adverse events in the open-label treatment period",
-        "Anti-drug antibodies (status) in the open-label treatment period",
+        "Number of Treatment-emergent Adverse Event in the Initial Treatment Period",
+        "Number of Treatment-emergent Adverse Events in the Open-label Treatment Period",
+        "Number of Treatment-emergent Adverse Events in the Long-term Extension Treatment Period",
+        "Number of Participants With Anti-drug Antibodies (Status) in the Initial Treatment Period",
+        "Number of Participants With Anti-drug Antibodies (Status) in the Open-label Treatment Period",
+        "Number of Participants With Anti-drug Antibodies (Status) in the Long-term Extension Treatment Period",
         "Change in Scoring Atopic Dermatitis (SCORAD)",
         "Change in Patient-Oriented Eczema Measure (POEM)",
         "Change in Eczema Area and Severity Index (EASI)"
@@ -2306,7 +2311,72 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Cohort 1 (6 to <12 years) - tralokinumab dose regimen A",
+              "type": "EXPERIMENTAL"
+            },
+            {
+              "label": "Cohort 1 (6 to <12 years) - tralokinumab dose regimen B",
+              "type": "EXPERIMENTAL"
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Tralokinumab - low dose regimen",
+              "type": "EXPERIMENTAL"
+            },
+            {
+              "label": "Tralokinumab - high dose regimen",
+              "type": "EXPERIMENTAL"
+            }
+          ],
+          "detectedAt": "2026-12-20T06:23:46.878Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Ctrough (trough concentration)",
+            "Cmax (maximum serum concentration)",
+            "AUC (area under the curve)",
+            "Tmax (time to maximum serum concentration)"
+          ],
+          "newValue": [
+            "Ctrough (Trough Concentration)",
+            "Cmax (Maximum Serum Concentration)",
+            "AUC (Area Under the Curve)",
+            "Tmax (Time to Maximum Serum Concentration)"
+          ],
+          "detectedAt": "2026-12-20T06:23:46.878Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Number of treatment-emergent adverse events in the initial treatment period",
+            "Anti-drug antibodies (status) in the initial treatment period",
+            "Number of treatment-emergent adverse events in the open-label treatment period",
+            "Anti-drug antibodies (status) in the open-label treatment period",
+            "Change in Scoring Atopic Dermatitis (SCORAD)",
+            "Change in Patient-Oriented Eczema Measure (POEM)",
+            "Change in Eczema Area and Severity Index (EASI)"
+          ],
+          "newValue": [
+            "Number of Treatment-emergent Adverse Event in the Initial Treatment Period",
+            "Number of Treatment-emergent Adverse Events in the Open-label Treatment Period",
+            "Number of Treatment-emergent Adverse Events in the Long-term Extension Treatment Period",
+            "Number of Participants With Anti-drug Antibodies (Status) in the Initial Treatment Period",
+            "Number of Participants With Anti-drug Antibodies (Status) in the Open-label Treatment Period",
+            "Number of Participants With Anti-drug Antibodies (Status) in the Long-term Extension Treatment Period",
+            "Change in Scoring Atopic Dermatitis (SCORAD)",
+            "Change in Patient-Oriented Eczema Measure (POEM)",
+            "Change in Eczema Area and Severity Index (EASI)"
+          ],
+          "detectedAt": "2026-12-20T06:23:46.878Z"
+        }
+      ]
     },
     {
       "id": "adhand",
@@ -2867,5 +2937,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-09T20:11:22.671Z"
+  "lastIngestedAt": "2026-12-20T06:23:46.878Z"
 }
