@@ -4,14 +4,14 @@
   "inn": "anifrolumab",
   "modality": "Biologic (BLA)",
   "sponsor": "ASTRAZENECA AB",
+  "mechanism": "Type I Interferon Receptor Antagonist",
   "pharmacology": {
     "drugClass": {
-      "name": "type I interferon (IFN) receptor antagonist",
+      "name": "Type I Interferon Receptor Antagonist",
       "provenance": {
-        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761451Orig1s000lbl.pdf",
-        "sourceLabel": "Label (ORIG-1), Highlights",
-        "quote": "SAPHNELO is a type I interferon (IFN) receptor antagonist indicated",
-        "extractedBy": "regex",
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22BLA761451%22&limit=1",
+        "sourceLabel": "openFDA: Established Pharmacologic Class",
+        "extractedBy": "api",
         "verified": false
       }
     },
@@ -172,7 +172,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "SINGLE-USE"
+      ]
     }
   },
   "trials": [
@@ -1497,7 +1500,7 @@
           }
         }
       ],
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "sponsor": "AstraZeneca",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -1519,7 +1522,7 @@
         "precision": "day"
       },
       "completionDate": {
-        "value": "2026-11-06",
+        "value": "2026-11-03",
         "precision": "day"
       },
       "enrollment": {
@@ -1552,15 +1555,109 @@
         }
       ],
       "primaryEndpoints": [
-        "British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) response"
+        "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment (BICLA) Response at Week 52 (Interim Analysis [IA])",
+        "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Response at Week 52"
       ],
       "secondaryEndpoints": [
-        "Time to first BICLA response sustained through Week 52",
-        "BICLA response with maintained low (or reduced) use of oral corticosteroid (OCS)",
-        "Time to flare",
-        "Maintained oral corticosteroid (OCS) reduction among patients with baseline OCS ≥10 mg/day.",
-        "Annualized flare rate",
-        "SRI4"
+        "DB Period: Percentage of Participants Who Were British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Responders at Week 52, and Had Maintained Low (or Reduced) Oral Corticosteroids (OCS) Use Through Week 52",
+        "DB Period: Time to British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Response Sustained Through Week 52",
+        "DB Period: Time to Flare Through Week 52",
+        "DB Period: Percentage of Participants With Baseline Oral Corticosteroids >=10 Milligram Per Day Who Had Maintained Oral Corticosteroids Reduction Through Week 52",
+        "DB Period: Annualized Flare Rate Through Week 52",
+        "DB Period: Percentage of Participants Who Achieved Systemic Lupus Erythematosus Responder Index of >=4 (SRI[4]) Response at Week 52",
+        "DB Period + Follow-up and OLE Period + Follow-up: Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Treatment-Emergent Serious Adverse Events (TESAEs) and Treatment-Emergent Adverse Events of Special Interest (TEAESIs)"
+      ],
+      "postedResults": [
+        {
+          "title": "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment (BICLA) Response at Week 52 (Interim Analysis [IA])",
+          "timeFrame": "Week 52",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "DB Period: Anifrolumab 120 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "DB Period: Placebo"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "value": "59.4",
+              "lowerLimit": "50.1",
+              "upperLimit": "68.7"
+            },
+            {
+              "groupId": "OG001",
+              "value": "43.9",
+              "lowerLimit": "34.6",
+              "upperLimit": "53.3"
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "pValue": "0.0211",
+              "method": "Cochran-Mantel-Haenszel",
+              "paramType": "Difference in response rate",
+              "paramValue": "15.5",
+              "ciPct": "95",
+              "ciLower": "2.3",
+              "ciUpper": "28.6"
+            }
+          ]
+        },
+        {
+          "title": "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Response at Week 52",
+          "timeFrame": "Week 52",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "DB Period: Anifrolumab 120 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "DB Period: Placebo"
+            }
+          ],
+          "measurements": [
+            {
+              "groupId": "OG000",
+              "value": "56.2",
+              "lowerLimit": "49.0",
+              "upperLimit": "63.4"
+            },
+            {
+              "groupId": "OG001",
+              "value": "37.1",
+              "lowerLimit": "30.0",
+              "upperLimit": "44.3"
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "pValue": "0.0002",
+              "method": "Cochran-Mantel-Haenszel",
+              "paramType": "Difference in response rate",
+              "paramValue": "19.1",
+              "ciPct": "95",
+              "ciLower": "9.0",
+              "ciUpper": "29.2"
+            }
+          ]
+        }
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -1597,6 +1694,12 @@
           "extractedBy": "api",
           "verified": false
         },
+        "postedResults": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT04877691?tab=results",
+          "sourceLabel": "ClinicalTrials.gov — posted results",
+          "extractedBy": "api",
+          "verified": false
+        },
         "citedIn": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761451Orig1s000ltr.pdf",
           "sourceLabel": "FDA approval package",
@@ -1606,7 +1709,154 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "ACTIVE_NOT_RECRUITING",
+          "newValue": "COMPLETED",
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2026-11-06",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-11-03",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "British Isles Lupus Assessment Group-based Composite Lupus Assessment (BICLA) response"
+          ],
+          "newValue": [
+            "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment (BICLA) Response at Week 52 (Interim Analysis [IA])",
+            "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Response at Week 52"
+          ],
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Time to first BICLA response sustained through Week 52",
+            "BICLA response with maintained low (or reduced) use of oral corticosteroid (OCS)",
+            "Time to flare",
+            "Maintained oral corticosteroid (OCS) reduction among patients with baseline OCS ≥10 mg/day.",
+            "Annualized flare rate",
+            "SRI4"
+          ],
+          "newValue": [
+            "DB Period: Percentage of Participants Who Were British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Responders at Week 52, and Had Maintained Low (or Reduced) Oral Corticosteroids (OCS) Use Through Week 52",
+            "DB Period: Time to British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Response Sustained Through Week 52",
+            "DB Period: Time to Flare Through Week 52",
+            "DB Period: Percentage of Participants With Baseline Oral Corticosteroids >=10 Milligram Per Day Who Had Maintained Oral Corticosteroids Reduction Through Week 52",
+            "DB Period: Annualized Flare Rate Through Week 52",
+            "DB Period: Percentage of Participants Who Achieved Systemic Lupus Erythematosus Responder Index of >=4 (SRI[4]) Response at Week 52",
+            "DB Period + Follow-up and OLE Period + Follow-up: Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Treatment-Emergent Serious Adverse Events (TESAEs) and Treatment-Emergent Adverse Events of Special Interest (TEAESIs)"
+          ],
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        },
+        {
+          "field": "postedResults",
+          "newValue": [
+            {
+              "title": "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment (BICLA) Response at Week 52 (Interim Analysis [IA])",
+              "timeFrame": "Week 52",
+              "paramType": "NUMBER",
+              "unitOfMeasure": "percentage of participants",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "DB Period: Anifrolumab 120 mg"
+                },
+                {
+                  "id": "OG001",
+                  "title": "DB Period: Placebo"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "59.4",
+                  "lowerLimit": "50.1",
+                  "upperLimit": "68.7"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "43.9",
+                  "lowerLimit": "34.6",
+                  "upperLimit": "53.3"
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "pValue": "0.0211",
+                  "method": "Cochran-Mantel-Haenszel",
+                  "paramType": "Difference in response rate",
+                  "paramValue": "15.5",
+                  "ciPct": "95",
+                  "ciLower": "2.3",
+                  "ciUpper": "28.6"
+                }
+              ]
+            },
+            {
+              "title": "DB Period: Percentage of Participants With British Isles Lupus Assessment Group-2004-Based Combined Lupus Assessment Response at Week 52",
+              "timeFrame": "Week 52",
+              "paramType": "NUMBER",
+              "unitOfMeasure": "percentage of participants",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "DB Period: Anifrolumab 120 mg"
+                },
+                {
+                  "id": "OG001",
+                  "title": "DB Period: Placebo"
+                }
+              ],
+              "measurements": [
+                {
+                  "groupId": "OG000",
+                  "value": "56.2",
+                  "lowerLimit": "49.0",
+                  "upperLimit": "63.4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "37.1",
+                  "lowerLimit": "30.0",
+                  "upperLimit": "44.3"
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "pValue": "0.0002",
+                  "method": "Cochran-Mantel-Haenszel",
+                  "paramType": "Difference in response rate",
+                  "paramValue": "19.1",
+                  "ciPct": "95",
+                  "ciLower": "9.0",
+                  "ciUpper": "29.2"
+                }
+              ]
+            }
+          ],
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        }
+      ]
     },
     {
       "id": "d3468c00002",
@@ -4617,7 +4867,7 @@
       "briefTitle": "Study to Characterise Pharmacokinetics (PK), Pharmacodynamics (PD), and Safety of Anifrolumab Administered Subcutaneously (SC) or Intravenously (IV)",
       "phase": "PHASE1",
       "roles": [],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "sponsor": "AstraZeneca",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -4631,7 +4881,7 @@
         }
       ],
       "startDate": {
-        "value": "2026-10-30",
+        "value": "2026-11-02",
         "precision": "day"
       },
       "primaryCompletionDate": {
@@ -4718,7 +4968,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "NOT_YET_RECRUITING",
+          "newValue": "RECRUITING",
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2026-10-30",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-11-02",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:17:23.676Z"
+        }
+      ]
     },
     {
       "id": "amana",
@@ -4832,5 +5101,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:36:11.733Z"
+  "lastIngestedAt": "2026-12-20T06:17:23.676Z"
 }
