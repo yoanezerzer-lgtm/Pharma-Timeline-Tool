@@ -919,7 +919,7 @@
       "briefTitle": "Cefepime-Zidebactam Versus Ceftazidime-Avibactam With or Without Colistin for Hospital-Acquired or Ventilator-Associated Bacterial Pneumonia",
       "phase": "PHASE3",
       "roles": [],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "sponsor": "Wockhardt",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -928,7 +928,7 @@
         "Ventilator Associated Bacterial Pneumonia (VABP)"
       ],
       "startDate": {
-        "value": "2026-10-28",
+        "value": "2026-11-03",
         "precision": "day"
       },
       "primaryCompletionDate": {
@@ -1014,7 +1014,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "NOT_YET_RECRUITING",
+          "newValue": "RECRUITING",
+          "detectedAt": "2026-12-20T06:18:25.087Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2026-10-28",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-11-03",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:18:25.087Z"
+        }
+      ]
     }
   ],
   "milestones": [
@@ -1058,5 +1077,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:12:56.134Z"
+  "lastIngestedAt": "2026-12-20T06:18:25.087Z"
 }

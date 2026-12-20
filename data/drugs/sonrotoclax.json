@@ -171,7 +171,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -508,11 +511,11 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2026-11-01",
+        "value": "2029-09-01",
         "precision": "month"
       },
       "completionDate": {
-        "value": "2026-11-01",
+        "value": "2029-09-01",
         "precision": "month"
       },
       "enrollment": {
@@ -599,7 +602,32 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2026-11-01",
+            "precision": "month"
+          },
+          "newValue": {
+            "value": "2029-09-01",
+            "precision": "month"
+          },
+          "detectedAt": "2026-12-20T06:22:48.306Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2026-11-01",
+            "precision": "month"
+          },
+          "newValue": {
+            "value": "2029-09-01",
+            "precision": "month"
+          },
+          "detectedAt": "2026-12-20T06:22:48.306Z"
+        }
+      ]
     },
     {
       "id": "bgb-11417-201",
@@ -943,7 +971,7 @@
         "labelName": {
           "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220711Orig1s000lbl.pdf",
           "sourceLabel": "Approved label, section 14",
-          "quote": "BGB-11417-201 (NCT05471843)",
+          "quote": "BGB-11417- 201 (NCT05471843)",
           "extractedBy": "regex",
           "verified": false
         }
@@ -1234,7 +1262,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2026-11-01",
+        "value": "2027-03-01",
         "precision": "month"
       },
       "completionDate": {
@@ -1261,7 +1289,7 @@
         {
           "label": "Arm A: Combination Therapy: Sonrotoclax + Zanubrutinib",
           "type": "EXPERIMENTAL",
-          "description": "Participants will receive sonrotoclax in combination with zanubrutinib daily for a fixed duration of 15 cycles."
+          "description": "Participants will receive zanubrutinib daily for the first 3 cycles, followed by sonrotoclax in combination with zanubrutinib daily for 12 cycles, for a total duration of 15 cycles."
         },
         {
           "label": "Arm B: Monotherapy: Zanubrutinib",
@@ -1273,7 +1301,7 @@
         "Complete Response (CR)/ Complete Response with Incomplete Bone Marrow Recovery (CRi) Rate"
       ],
       "secondaryEndpoints": [
-        "Undetectable Minimal Residual Disease at < 10^-4Sensitivity (uMRD4) Rate",
+        "Undetectable Minimal Residual Disease at < 10^-4 Sensitivity (uMRD4) Rate",
         "CR/CRi Rate per Investigator Response Assessment",
         "Overall Response Rate (ORR) per IRC and Investigator Response Assessment",
         "Duration of Response (DOR) per Investigator Response Assessment",
@@ -1319,7 +1347,74 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2026-11-01",
+            "precision": "month"
+          },
+          "newValue": {
+            "value": "2027-03-01",
+            "precision": "month"
+          },
+          "detectedAt": "2026-12-20T06:22:48.306Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Arm A: Combination Therapy: Sonrotoclax + Zanubrutinib",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive sonrotoclax in combination with zanubrutinib daily for a fixed duration of 15 cycles."
+            },
+            {
+              "label": "Arm B: Monotherapy: Zanubrutinib",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants will receive zanubrutinib monotherapy daily until disease progression or unacceptable toxicity, whichever occurs first."
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Arm A: Combination Therapy: Sonrotoclax + Zanubrutinib",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive zanubrutinib daily for the first 3 cycles, followed by sonrotoclax in combination with zanubrutinib daily for 12 cycles, for a total duration of 15 cycles."
+            },
+            {
+              "label": "Arm B: Monotherapy: Zanubrutinib",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Participants will receive zanubrutinib monotherapy daily until disease progression or unacceptable toxicity, whichever occurs first."
+            }
+          ],
+          "detectedAt": "2026-12-20T06:22:48.306Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Undetectable Minimal Residual Disease at < 10^-4Sensitivity (uMRD4) Rate",
+            "CR/CRi Rate per Investigator Response Assessment",
+            "Overall Response Rate (ORR) per IRC and Investigator Response Assessment",
+            "Duration of Response (DOR) per Investigator Response Assessment",
+            "Time to Response (TTR) per IRC and Investigator Response Assessment",
+            "Landmark Progression-free Survival Rate at 24 Months per Investigator Assessment",
+            "Progression-free Survival (PFS) per Investigator Response Assessment",
+            "Overall Survival (OS)",
+            "Number of Participants with Adverse Events (AEs)"
+          ],
+          "newValue": [
+            "Undetectable Minimal Residual Disease at < 10^-4 Sensitivity (uMRD4) Rate",
+            "CR/CRi Rate per Investigator Response Assessment",
+            "Overall Response Rate (ORR) per IRC and Investigator Response Assessment",
+            "Duration of Response (DOR) per Investigator Response Assessment",
+            "Time to Response (TTR) per IRC and Investigator Response Assessment",
+            "Landmark Progression-free Survival Rate at 24 Months per Investigator Assessment",
+            "Progression-free Survival (PFS) per Investigator Response Assessment",
+            "Overall Survival (OS)",
+            "Number of Participants with Adverse Events (AEs)"
+          ],
+          "detectedAt": "2026-12-20T06:22:48.306Z"
+        }
+      ]
     },
     {
       "id": "bgb-16673-104",
@@ -2454,6 +2549,129 @@
         }
       },
       "changeLog": []
+    },
+    {
+      "id": "cadance-306",
+      "nctId": "NCT07997977",
+      "protocolNumber": "BGB-16673-306",
+      "acronym": "CaDAnCe-306",
+      "title": "A Phase 3, Open-Label, Randomized Study of Tacabrutideg (BGB-16673) Plus Sonrotoclax (BGB-11417) Compared to Investigator's Choice (Venetoclax Plus Rituximab or Pirtobrutinib) in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+      "briefTitle": "A Study to Evaluate the Safety and Efficacy of Tacabrutideg Plus Sonrotoclax Compared to Investigator's Choice in Patients With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+      "phase": "PHASE3",
+      "roles": [],
+      "status": "RECRUITING",
+      "sponsor": "BeOne Medicines",
+      "sponsorClass": "INDUSTRY",
+      "studyType": "INTERVENTIONAL",
+      "conditions": [
+        "Chronic Lymphocytic Leukemia",
+        "Small Lymphocytic Lymphoma"
+      ],
+      "conditionMesh": [
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        }
+      ],
+      "startDate": {
+        "value": "2026-12-01",
+        "precision": "month"
+      },
+      "primaryCompletionDate": {
+        "value": "2030-10-31",
+        "precision": "day"
+      },
+      "completionDate": {
+        "value": "2030-10-31",
+        "precision": "day"
+      },
+      "enrollment": {
+        "count": 360,
+        "type": "ESTIMATED"
+      },
+      "design": {
+        "allocation": "RANDOMIZED",
+        "masking": "NONE",
+        "model": "PARALLEL",
+        "primaryPurpose": "TREATMENT"
+      },
+      "population": {
+        "minAge": "18 Years",
+        "sex": "ALL",
+        "healthyVolunteers": false,
+        "keyCriteria": []
+      },
+      "arms": [
+        {
+          "label": "Arm A: Tacabrutideg + Sonrotoclax",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive a combination treatment of tacabrutideg + sonrotoclax for a fixed-duration followed by observation."
+        },
+        {
+          "label": "Arm B: Investigator's Choice of venetoclax plus rituximab (VR) or pirtobrutinib monotherapy",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will receive investigator's choice of fixed-duration venetoclax plus rituximab (VR) followed by observation or continuous pirtobrutinib monotherapy."
+        }
+      ],
+      "primaryEndpoints": [
+        "Progression-Free Survival (PFS) as assessed by Independent Review Committee (IRC) for Arm A versus Arm B"
+      ],
+      "secondaryEndpoints": [
+        "Complete response rate (CRR) as assessed by IRC for Arm A versus Arm B",
+        "Overall Survival (OS) for Arm A versus Arm B",
+        "Rate of undetectable minimal residual disease (uMRD4) for Arm A versus VR",
+        "uMRD4 Rate at EOT Response Assessment for Arm A vs VR",
+        "uMRD4-CR rate for Arm A versus VR",
+        "Overall response rate (ORR) by IRC and by Investigator Assessment for Arm A versus Arm B",
+        "Duration of Response (DOR) by IRC and by Investigator Assessment for Arm A versus Arm B",
+        "Complete response rate (CRR) as assessed by the Investigator for Arm A versus Arm B",
+        "Time to Next Anti-CLL/SLL treatment (TTNT) for Arm A versus Arm B",
+        "Number of Participants with Adverse Events (AEs)",
+        "PFS as assessed by the investigator in Arm A versus Arm B",
+        "Change from Baseline in European Organization for Research and Treatment of Cancer Quality of Life questionnaire (EORTC QLQ) - F17 Global Health Status (GHS), Role Functioning, and Physical Functioning Scores",
+        "Change from Baseline in EORTC QLQ-CLL17 Symptom Burden and Physical Condition/Fatigue Score"
+      ],
+      "metPrimaryEndpoint": null,
+      "takeaways": [],
+      "limitations": [],
+      "publications": [],
+      "provenance": {
+        "phase": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07997977",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "startDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07997977",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "primaryCompletionDate": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07997977",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "enrollment": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07997977",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        },
+        "design": {
+          "sourceUrl": "https://clinicaltrials.gov/study/NCT07997977",
+          "sourceLabel": "ClinicalTrials.gov",
+          "extractedBy": "api",
+          "verified": false
+        }
+      },
+      "changeLog": []
     }
   ],
   "milestones": [
@@ -2497,5 +2715,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:39:24.209Z"
+  "lastIngestedAt": "2026-12-20T06:22:48.306Z"
 }

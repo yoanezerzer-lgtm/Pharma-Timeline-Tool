@@ -177,7 +177,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -446,7 +449,7 @@
         "labelName": {
           "sourceUrl": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220149Orig1s000lbl.pdf",
           "sourceLabel": "Approved label, section 14",
-          "quote": "PSO-3 (NCT06095115)",
+          "quote": "PSO-3 [NCT06095115]",
           "extractedBy": "regex",
           "verified": false
         },
@@ -674,7 +677,7 @@
         "labelName": {
           "sourceUrl": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220149Orig1s000lbl.pdf",
           "sourceLabel": "Approved label, section 14",
-          "quote": "PSO-4 (NCT06095102)",
+          "quote": "PSO-4 [NCT06095102]",
           "extractedBy": "regex",
           "verified": false
         },
@@ -947,7 +950,7 @@
         "labelName": {
           "sourceUrl": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220149Orig1s000lbl.pdf",
           "sourceLabel": "Approved label, section 14",
-          "quote": "PSO-1 (NCT06143878)",
+          "quote": "PSO-1 [NCT06143878]",
           "extractedBy": "regex",
           "verified": false
         }
@@ -1213,7 +1216,7 @@
         "labelName": {
           "sourceUrl": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220149Orig1s000lbl.pdf",
           "sourceLabel": "Approved label, section 14",
-          "quote": "PSO-2 (NCT06220604)",
+          "quote": "PSO-2 [NCT06220604]",
           "extractedBy": "regex",
           "verified": false
         }
@@ -1247,7 +1250,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2027-02-10",
+        "value": "2027-11-23",
         "precision": "day"
       },
       "completionDate": {
@@ -1255,7 +1258,7 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 813,
+        "count": 818,
         "type": "ACTUAL"
       },
       "design": {
@@ -1350,16 +1353,28 @@
           "detectedAt": "2026-11-07T16:38:04.675Z"
         },
         {
-          "field": "enrollment",
+          "field": "primaryCompletionDate",
           "previousValue": {
-            "count": 750,
-            "type": "ESTIMATED"
+            "value": "2027-02-10",
+            "precision": "day"
           },
           "newValue": {
+            "value": "2027-11-23",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:20:17.383Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
             "count": 813,
             "type": "ACTUAL"
           },
-          "detectedAt": "2026-11-07T16:38:04.675Z"
+          "newValue": {
+            "count": 818,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-20T06:20:17.383Z"
         }
       ]
     },
@@ -1527,7 +1542,7 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 896,
+        "count": 903,
         "type": "ACTUAL"
       },
       "design": {
@@ -1671,14 +1686,14 @@
         {
           "field": "enrollment",
           "previousValue": {
-            "count": 882,
-            "type": "ESTIMATED"
-          },
-          "newValue": {
             "count": 896,
             "type": "ACTUAL"
           },
-          "detectedAt": "2026-11-07T16:38:04.675Z"
+          "newValue": {
+            "count": 903,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-20T06:20:17.383Z"
         }
       ]
     },
@@ -1900,5 +1915,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-09T20:20:06.272Z"
+  "lastIngestedAt": "2026-12-20T06:20:17.383Z"
 }

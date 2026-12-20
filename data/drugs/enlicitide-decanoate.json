@@ -157,7 +157,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -3571,7 +3574,7 @@
       "briefTitle": "A Clinical Study of Enlicitide in Participants With High Cholesterol (MK-0616-037)",
       "phase": "PHASE3",
       "roles": [],
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "sponsor": "Merck Sharp & Dohme LLC",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -3593,7 +3596,7 @@
         "precision": "day"
       },
       "completionDate": {
-        "value": "2026-11-05",
+        "value": "2026-10-27",
         "precision": "day"
       },
       "enrollment": {
@@ -3685,7 +3688,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "ACTIVE_NOT_RECRUITING",
+          "newValue": "COMPLETED",
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2026-11-05",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-10-27",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        }
+      ]
     },
     {
       "id": "0616a-039",
@@ -4320,11 +4342,11 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2027-11-26",
+        "value": "2031-02-14",
         "precision": "day"
       },
       "completionDate": {
-        "value": "2027-11-26",
+        "value": "2031-02-14",
         "precision": "day"
       },
       "enrollment": {
@@ -4347,7 +4369,7 @@
         {
           "label": "Enlicitide Decanoate",
           "type": "EXPERIMENTAL",
-          "description": "Participants will receive 20 mg enlicitide decanoate orally once daily (qd) for up to 24 weeks."
+          "description": "Participants will receive 20 mg enlicitide decanoate orally once daily (qd) for up to 24 weeks during the blinded period. After the completion of the blinded period participants have the option to continue receiving MK-0616 throughout the OLE period."
         },
         {
           "label": "Placebo",
@@ -4356,16 +4378,18 @@
         }
       ],
       "primaryEndpoints": [
-        "Mean Percent Change From Baseline in Low-density Lipoprotein Cholesterol (LDL-C) at Week 24",
-        "Number of Participants with One or More Adverse Events (AEs)",
-        "Number of Participants who Discontinue Study Drug Due to One or More AEs"
+        "Blinded Period: Mean Percent Change From Baseline in Low-density Lipoprotein Cholesterol (LDL-C) at Week 24",
+        "Blinded Period: Number of Participants with One or More Adverse Events (AEs)",
+        "Blinded Period: Number of Participants who Discontinue Study Drug Due to One or More AEs",
+        "Open Label Extension (OLE) Period: Number of Participants with One or More Adverse Events (AEs)",
+        "OLE Period: Number of Participants who Discontinue Study Drug Due to One or More AEs"
       ],
       "secondaryEndpoints": [
-        "Mean Percent Change From Baseline in Non High-Density Lipoprotein Cholesterol (Non-HDL-C) at Week 24",
-        "Mean Percent Change From Baseline in Apolipoprotein B (ApoB) at Week 24",
-        "Percent Change From Baseline in Lipoprotein (a) (Lp(a)) at Week 24",
-        "Percentage of Participants With LDL-C <70 mg/dL and ≥50% Reduction From Baseline at Week 24",
-        "Percentage of Participants With LDL-C <55 mg/dL and ≥50% Reduction From Baseline at Week 24"
+        "Blinded Period: Mean Percent Change From Baseline in Non High-Density Lipoprotein Cholesterol (Non-HDL-C) at Week 24",
+        "Blinded Period: Mean Percent Change From Baseline in Apolipoprotein B (ApoB) at Week 24",
+        "Blinded Period: Percent Change From Baseline in Lipoprotein (a) (Lp(a)) at Week 24",
+        "Blinded Period: Percentage of Participants With LDL-C <70 mg/dL and ≥50% Reduction From Baseline at Week 24",
+        "Blinded Period: Percentage of Participants With LDL-C <55 mg/dL and ≥50% Reduction From Baseline at Week 24"
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -4403,7 +4427,94 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2027-11-26",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2031-02-14",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2027-11-26",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2031-02-14",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "Enlicitide Decanoate",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive 20 mg enlicitide decanoate orally once daily (qd) for up to 24 weeks."
+            },
+            {
+              "label": "Placebo",
+              "type": "OTHER",
+              "description": "Participants will receive placebo orally qd for up to 24 weeks."
+            }
+          ],
+          "newValue": [
+            {
+              "label": "Enlicitide Decanoate",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive 20 mg enlicitide decanoate orally once daily (qd) for up to 24 weeks during the blinded period. After the completion of the blinded period participants have the option to continue receiving MK-0616 throughout the OLE period."
+            },
+            {
+              "label": "Placebo",
+              "type": "OTHER",
+              "description": "Participants will receive placebo orally qd for up to 24 weeks."
+            }
+          ],
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Mean Percent Change From Baseline in Low-density Lipoprotein Cholesterol (LDL-C) at Week 24",
+            "Number of Participants with One or More Adverse Events (AEs)",
+            "Number of Participants who Discontinue Study Drug Due to One or More AEs"
+          ],
+          "newValue": [
+            "Blinded Period: Mean Percent Change From Baseline in Low-density Lipoprotein Cholesterol (LDL-C) at Week 24",
+            "Blinded Period: Number of Participants with One or More Adverse Events (AEs)",
+            "Blinded Period: Number of Participants who Discontinue Study Drug Due to One or More AEs",
+            "Open Label Extension (OLE) Period: Number of Participants with One or More Adverse Events (AEs)",
+            "OLE Period: Number of Participants who Discontinue Study Drug Due to One or More AEs"
+          ],
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Mean Percent Change From Baseline in Non High-Density Lipoprotein Cholesterol (Non-HDL-C) at Week 24",
+            "Mean Percent Change From Baseline in Apolipoprotein B (ApoB) at Week 24",
+            "Percent Change From Baseline in Lipoprotein (a) (Lp(a)) at Week 24",
+            "Percentage of Participants With LDL-C <70 mg/dL and ≥50% Reduction From Baseline at Week 24",
+            "Percentage of Participants With LDL-C <55 mg/dL and ≥50% Reduction From Baseline at Week 24"
+          ],
+          "newValue": [
+            "Blinded Period: Mean Percent Change From Baseline in Non High-Density Lipoprotein Cholesterol (Non-HDL-C) at Week 24",
+            "Blinded Period: Mean Percent Change From Baseline in Apolipoprotein B (ApoB) at Week 24",
+            "Blinded Period: Percent Change From Baseline in Lipoprotein (a) (Lp(a)) at Week 24",
+            "Blinded Period: Percentage of Participants With LDL-C <70 mg/dL and ≥50% Reduction From Baseline at Week 24",
+            "Blinded Period: Percentage of Participants With LDL-C <55 mg/dL and ≥50% Reduction From Baseline at Week 24"
+          ],
+          "detectedAt": "2026-12-20T06:19:06.142Z"
+        }
+      ]
     }
   ],
   "milestones": [
@@ -4447,5 +4558,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:37:08.549Z"
+  "lastIngestedAt": "2026-12-20T06:19:06.142Z"
 }

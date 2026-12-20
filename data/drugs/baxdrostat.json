@@ -184,7 +184,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -2694,7 +2697,7 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 212,
+        "count": 246,
         "type": "ACTUAL"
       },
       "design": {
@@ -2769,7 +2772,20 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 212,
+            "type": "ACTUAL"
+          },
+          "newValue": {
+            "count": 246,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-20T06:17:50.754Z"
+        }
+      ]
     },
     {
       "id": "baxduo-baltic",
@@ -3033,5 +3049,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:36:09.442Z"
+  "lastIngestedAt": "2026-12-20T06:17:50.754Z"
 }

@@ -564,7 +564,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2026-12-31",
+        "value": "2027-12-31",
         "precision": "day"
       },
       "completionDate": {
@@ -572,7 +572,7 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 751,
+        "count": 753,
         "type": "ACTUAL"
       },
       "design": {
@@ -717,6 +717,30 @@
             }
           ],
           "detectedAt": "2026-11-20T01:12:10.493Z"
+        },
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2026-12-31",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2027-12-31",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-20T06:17:25.817Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 751,
+            "type": "ACTUAL"
+          },
+          "newValue": {
+            "count": 753,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-20T06:17:25.817Z"
         }
       ]
     },
@@ -1958,5 +1982,5 @@
       "type": "fda_review"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:12:10.493Z"
+  "lastIngestedAt": "2026-12-20T06:17:25.817Z"
 }
