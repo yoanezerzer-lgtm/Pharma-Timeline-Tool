@@ -131,7 +131,10 @@
           "extractedBy": "regex",
           "verified": false
         }
-      }
+      },
+      "routes": [
+        "ORAL"
+      ]
     }
   },
   "trials": [
@@ -1050,6 +1053,10 @@
         "value": "2028-08-04",
         "precision": "day"
       },
+      "readoutDate": {
+        "value": "2024-12-19",
+        "precision": "day"
+      },
       "enrollment": {
         "count": 514,
         "type": "ACTUAL"
@@ -1309,11 +1316,7 @@
           ],
           "detectedAt": "2026-11-09T20:20:04.943Z"
         }
-      ],
-      "readoutDate": {
-        "value": "2024-12-19",
-        "precision": "day"
-      }
+      ]
     },
     {
       "id": "8591a-051",
@@ -1362,6 +1365,10 @@
       },
       "completionDate": {
         "value": "2028-07-11",
+        "precision": "day"
+      },
+      "readoutDate": {
+        "value": "2024-12-19",
         "precision": "day"
       },
       "enrollment": {
@@ -1642,11 +1649,7 @@
           ],
           "detectedAt": "2026-11-09T20:20:04.943Z"
         }
-      ],
-      "readoutDate": {
-        "value": "2024-12-19",
-        "precision": "day"
-      }
+      ]
     },
     {
       "id": "8591a-053",
@@ -1767,7 +1770,7 @@
       "nctId": "NCT05766501",
       "protocolNumber": "8591A-054",
       "title": "A Phase 3 Open-label Clinical Study of Doravirine/Islatravir (DOR/ISL [100 mg/0.25 mg]) Once Daily for the Treatment of HIV-1 Infection in Participants Who Previously Received DOR/ISL (100 mg/0.75 mg) QD in a Phase 3 Clinical Study",
-      "briefTitle": "A Study of Doravirine/Islatravir (DOR/ISL, MK-8591A) for the Treatment of Human Immunodeficiency Virus 1 (HIV-1) Infection in Participants Who Previously Received DOR/ISL (MK-8591A-054)",
+      "briefTitle": "A Study of Doravirine/Islatravir (DOR/ISL [100mg/0.25mg], MK-8591A) for the Treatment of Human Immunodeficiency Virus 1 (HIV-1) Infection in Participants Who Previously Received DOR/ISL (MK-8591A-054)",
       "phase": "PHASE3",
       "roles": [],
       "status": "ACTIVE_NOT_RECRUITING",
@@ -1813,20 +1816,20 @@
       },
       "arms": [
         {
-          "label": "DOR/ISL",
+          "label": "DOR/ISL (100mg/0.25mg)",
           "type": "EXPERIMENTAL",
           "description": "Participants will receive fixed dose combination (FDC) tablet of DOR/ISL (100 mg/0.25 mg) taken once daily (QD) orally from Day 1 to Week 96. After Week 96, eligible participants may continue on DOR/ISL until week 240 or until DOR/ISL becomes commercially accessible, whichever comes first."
         }
       ],
       "primaryEndpoints": [
-        "Percentage of Participants with One or More Adverse Event (AE)",
-        "Percentage of participants who Discontinue Study Intervention Due to an AE"
+        "Number of Participants With One or More Adverse Event (AE)",
+        "Number of Participants Who Discontinue Study Intervention Due to an AE"
       ],
       "secondaryEndpoints": [
-        "Percentage of Participants with HIV-1 Ribonucleic Acid (RNA) ≥50 copies/mL at Week 96",
-        "Percentage of Participants with HIV-1 RNA <50 copies/mL at Week 96",
-        "Percentage of Participants with HIV-1 RNA <200 copies/mL at Week 96",
-        "Percentage of Participants with Evidence of Viral Drug Resistance-Associated Substitutions"
+        "Percentage of Participants With HIV-1 Ribonucleic Acid (RNA) ≥50 Copies/mL at Week 96",
+        "Percentage of Participants With HIV-1 RNA <50 Copies/mL at Week 96",
+        "Percentage of Participants With HIV-1 RNA <200 Copies/mL at Week 96",
+        "Percentage of Participants With Evidence of Viral Drug Resistance-Associated Substitutions"
       ],
       "metPrimaryEndpoint": null,
       "takeaways": [],
@@ -1864,7 +1867,60 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "briefTitle",
+          "previousValue": "A Study of Doravirine/Islatravir (DOR/ISL, MK-8591A) for the Treatment of Human Immunodeficiency Virus 1 (HIV-1) Infection in Participants Who Previously Received DOR/ISL (MK-8591A-054)",
+          "newValue": "A Study of Doravirine/Islatravir (DOR/ISL [100mg/0.25mg], MK-8591A) for the Treatment of Human Immunodeficiency Virus 1 (HIV-1) Infection in Participants Who Previously Received DOR/ISL (MK-8591A-054)",
+          "detectedAt": "2026-12-27T07:14:15.546Z"
+        },
+        {
+          "field": "arms",
+          "previousValue": [
+            {
+              "label": "DOR/ISL",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive fixed dose combination (FDC) tablet of DOR/ISL (100 mg/0.25 mg) taken once daily (QD) orally from Day 1 to Week 96. After Week 96, eligible participants may continue on DOR/ISL until week 240 or until DOR/ISL becomes commercially accessible, whichever comes first."
+            }
+          ],
+          "newValue": [
+            {
+              "label": "DOR/ISL (100mg/0.25mg)",
+              "type": "EXPERIMENTAL",
+              "description": "Participants will receive fixed dose combination (FDC) tablet of DOR/ISL (100 mg/0.25 mg) taken once daily (QD) orally from Day 1 to Week 96. After Week 96, eligible participants may continue on DOR/ISL until week 240 or until DOR/ISL becomes commercially accessible, whichever comes first."
+            }
+          ],
+          "detectedAt": "2026-12-27T07:14:15.546Z"
+        },
+        {
+          "field": "primaryEndpoints",
+          "previousValue": [
+            "Percentage of Participants with One or More Adverse Event (AE)",
+            "Percentage of participants who Discontinue Study Intervention Due to an AE"
+          ],
+          "newValue": [
+            "Number of Participants With One or More Adverse Event (AE)",
+            "Number of Participants Who Discontinue Study Intervention Due to an AE"
+          ],
+          "detectedAt": "2026-12-27T07:14:15.546Z"
+        },
+        {
+          "field": "secondaryEndpoints",
+          "previousValue": [
+            "Percentage of Participants with HIV-1 Ribonucleic Acid (RNA) ≥50 copies/mL at Week 96",
+            "Percentage of Participants with HIV-1 RNA <50 copies/mL at Week 96",
+            "Percentage of Participants with HIV-1 RNA <200 copies/mL at Week 96",
+            "Percentage of Participants with Evidence of Viral Drug Resistance-Associated Substitutions"
+          ],
+          "newValue": [
+            "Percentage of Participants With HIV-1 Ribonucleic Acid (RNA) ≥50 Copies/mL at Week 96",
+            "Percentage of Participants With HIV-1 RNA <50 Copies/mL at Week 96",
+            "Percentage of Participants With HIV-1 RNA <200 Copies/mL at Week 96",
+            "Percentage of Participants With Evidence of Viral Drug Resistance-Associated Substitutions"
+          ],
+          "detectedAt": "2026-12-27T07:14:15.546Z"
+        }
+      ]
     },
     {
       "id": "8591a-055",
@@ -2113,7 +2169,7 @@
       "briefTitle": "DOR/ISL in Pediatric Participants With HIV-1, <18 Years of Age and ≥ 35 kg",
       "phase": "PHASE2",
       "roles": [],
-      "status": "NOT_YET_RECRUITING",
+      "status": "RECRUITING",
       "sponsor": "Merck Sharp & Dohme LLC",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -2128,7 +2184,7 @@
         }
       ],
       "startDate": {
-        "value": "2026-12-23",
+        "value": "2026-11-17",
         "precision": "day"
       },
       "primaryCompletionDate": {
@@ -2219,7 +2275,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "NOT_YET_RECRUITING",
+          "newValue": "RECRUITING",
+          "detectedAt": "2026-12-27T07:14:15.546Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2026-12-23",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-11-17",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:14:15.546Z"
+        }
+      ]
     }
   ],
   "milestones": [
@@ -2263,5 +2338,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-18T19:35:59.272Z"
+  "lastIngestedAt": "2026-12-27T07:14:15.546Z"
 }

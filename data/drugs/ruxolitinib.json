@@ -8,8 +8,8 @@
     "drugClass": {
       "name": "Janus kinase (JAK) inhibitor",
       "provenance": {
-        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s009sdn953lbl.pdf",
-        "sourceLabel": "Label (SUPPL-9), Highlights",
+        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s011lbl.pdf",
+        "sourceLabel": "Label (SUPPL-11), Highlights",
         "quote": "OPZELURA is a Janus kinase (JAK) inhibitor indicated",
         "extractedBy": "regex",
         "verified": false
@@ -24,9 +24,9 @@
         "the treatment of a type of vitiligo called nonsegmental vitiligo in adults and children 12 years of age and older. The use of OPZELURA along with therapeutic biologics, other JAK inhibitors, or strong immunosuppressants such as azathioprine or cyclosporine is not recommended."
       ],
       "provenance": {
-        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s009sdn953lbl.pdf",
-        "sourceLabel": "Label (SUPPL-9), patient information: \"What is Opzelura?\"",
-        "page": 24,
+        "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s011lbl.pdf",
+        "sourceLabel": "Label (SUPPL-11), patient information: \"What is Opzelura?\"",
+        "page": 23,
         "extractedBy": "regex",
         "verified": false
       }
@@ -208,8 +208,8 @@
       "labelCompany": {
         "name": "Incyte Corporation",
         "provenance": {
-          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s009sdn953lbl.pdf",
-          "sourceLabel": "Label (SUPPL-9)",
+          "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s011lbl.pdf",
+          "sourceLabel": "Label (SUPPL-11)",
           "quote": "Manufactured for: Incyte Corporation",
           "extractedBy": "regex",
           "verified": false
@@ -6159,6 +6159,25 @@
         "extractedBy": "api",
         "verified": false
       }
+    },
+    {
+      "id": "fda-suppl-11",
+      "type": "FDA_SUPPLEMENT",
+      "region": "US",
+      "date": {
+        "value": "2026-12-18",
+        "precision": "day"
+      },
+      "label": "Supplement approved — labeling",
+      "shortLabel": "+Labeling",
+      "description": "Labeling",
+      "submissionNumber": "SUPPL-11",
+      "provenance": {
+        "sourceUrl": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22NDA215309%22&limit=1",
+        "sourceLabel": "openFDA Drugs@FDA",
+        "extractedBy": "api",
+        "verified": false
+      }
     }
   ],
   "sources": [
@@ -6182,58 +6201,64 @@
     },
     {
       "id": "doc-2",
+      "label": "Label (SUPPL-11)",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215309s011lbl.pdf",
+      "type": "fda_label"
+    },
+    {
+      "id": "doc-3",
       "label": "Letter (SUPPL-7)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215309Orig1s007ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-3",
+      "id": "doc-4",
       "label": "Label (SUPPL-7)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2025/215309s007lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-4",
+      "id": "doc-5",
       "label": "Letter (SUPPL-1)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215309Orig1s001ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-5",
+      "id": "doc-6",
       "label": "Label (SUPPL-1)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215309s001lbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-6",
+      "id": "doc-7",
       "label": "Review (SUPPL-1)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/215309Orig1s001.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-7",
+      "id": "doc-8",
       "label": "Letter (ORIG-1)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2022/215309Orig1s000Corrected ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-8",
+      "id": "doc-9",
       "label": "Label (ORIG-1)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/215309Orig1s000correctedlbl.pdf",
       "type": "fda_label"
     },
     {
-      "id": "doc-9",
+      "id": "doc-10",
       "label": "Letter (SUPPL-4)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/215309Orig1s004ltr.pdf",
       "type": "fda_review"
     },
     {
-      "id": "doc-10",
+      "id": "doc-11",
       "label": "Label (SUPPL-4)",
       "url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2023/215309s004lbl.pdf",
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-20T01:19:10.390Z"
+  "lastIngestedAt": "2026-12-27T07:18:00.150Z"
 }
