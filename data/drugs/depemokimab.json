@@ -1436,7 +1436,7 @@
       "briefTitle": "Efficacy and Safety of Depemokimab Compared With Mepolizumab in Adults With Relapsing or Refractory Eosinophilic Granulomatosis With Polyangiitis (EGPA)",
       "phase": "PHASE3",
       "roles": [],
-      "status": "ACTIVE_NOT_RECRUITING",
+      "status": "COMPLETED",
       "sponsor": "GlaxoSmithKline",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -1454,7 +1454,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2026-09-29",
+        "value": "2026-10-06",
         "precision": "day"
       },
       "completionDate": {
@@ -1537,7 +1537,26 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "ACTIVE_NOT_RECRUITING",
+          "newValue": "COMPLETED",
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        },
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2026-09-29",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2026-10-06",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        }
+      ]
     },
     {
       "id": "destiny",
@@ -1771,7 +1790,7 @@
       "briefTitle": "Depemokimab Asthma Imaging and Bronchoscopy Sub-Study",
       "phase": "PHASE3",
       "roles": [],
-      "status": "RECRUITING",
+      "status": "ACTIVE_NOT_RECRUITING",
       "sponsor": "GlaxoSmithKline",
       "sponsorClass": "INDUSTRY",
       "studyType": "INTERVENTIONAL",
@@ -1785,11 +1804,11 @@
         }
       ],
       "startDate": {
-        "value": "2024-07-19",
+        "value": "2025-06-03",
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2028-01-05",
+        "value": "2028-02-11",
         "precision": "day"
       },
       "completionDate": {
@@ -1797,8 +1816,8 @@
         "precision": "day"
       },
       "enrollment": {
-        "count": 150,
-        "type": "ESTIMATED"
+        "count": 112,
+        "type": "ACTUAL"
       },
       "design": {
         "allocation": "NA",
@@ -1869,7 +1888,50 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "status",
+          "previousValue": "RECRUITING",
+          "newValue": "ACTIVE_NOT_RECRUITING",
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        },
+        {
+          "field": "startDate",
+          "previousValue": {
+            "value": "2024-07-19",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2025-06-03",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        },
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2028-01-05",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2028-02-11",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        },
+        {
+          "field": "enrollment",
+          "previousValue": {
+            "count": 150,
+            "type": "ESTIMATED"
+          },
+          "newValue": {
+            "count": 112,
+            "type": "ACTUAL"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        }
+      ]
     },
     {
       "id": "endura-1",
@@ -2120,11 +2182,11 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2029-04-30",
+        "value": "2029-04-02",
         "precision": "day"
       },
       "completionDate": {
-        "value": "2029-06-08",
+        "value": "2029-06-04",
         "precision": "day"
       },
       "enrollment": {
@@ -2200,7 +2262,32 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2029-04-30",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2029-04-02",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        },
+        {
+          "field": "completionDate",
+          "previousValue": {
+            "value": "2029-06-08",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2029-06-04",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        }
+      ]
     },
     {
       "id": "modify",
@@ -2448,7 +2535,7 @@
         "precision": "day"
       },
       "primaryCompletionDate": {
-        "value": "2027-06-28",
+        "value": "2027-06-17",
         "precision": "day"
       },
       "completionDate": {
@@ -2525,7 +2612,20 @@
           "verified": false
         }
       },
-      "changeLog": []
+      "changeLog": [
+        {
+          "field": "primaryCompletionDate",
+          "previousValue": {
+            "value": "2027-06-28",
+            "precision": "day"
+          },
+          "newValue": {
+            "value": "2027-06-17",
+            "precision": "day"
+          },
+          "detectedAt": "2026-12-27T07:13:53.066Z"
+        }
+      ]
     }
   ],
   "milestones": [
@@ -2594,5 +2694,5 @@
       "type": "fda_label"
     }
   ],
-  "lastIngestedAt": "2026-11-07T16:37:07.698Z"
+  "lastIngestedAt": "2026-12-27T07:13:53.066Z"
 }
